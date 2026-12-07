@@ -1,0 +1,11 @@
+name: "Wiki-Go"
+description: "Wiki platform that needs no database, storing its pages as flat files. It suits individuals and teams who want a self-hosted wiki with few moving parts."
+source_url: "https://leomoon.com/downloads/web-apps/wiki-go/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/leomoon.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://leomoon.com/downloads/web-apps/wiki-go/>\n- Repository: <https://github.com/leomoon-studios/wiki-go>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

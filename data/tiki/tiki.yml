@@ -1,0 +1,12 @@
+name: "Tiki"
+description: "Wiki-based content management and groupware suite. It bundles many tools in one application, such as wiki pages, forums, trackers and calendars."
+source_url: "https://tiki.org/HomePage"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/tiki.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tiki.org/HomePage>\n- Repository: <https://gitlab.com/tikiwiki/tiki>\n\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 18:04"

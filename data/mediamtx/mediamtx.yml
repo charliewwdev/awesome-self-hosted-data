@@ -1,0 +1,11 @@
+name: "MediaMTX"
+description: "Dependency-free media server and proxy for live video and audio. It accepts, serves, records and relays streams using protocols such as SRT, RTSP and WebRTC."
+source_url: "https://mediamtx.org"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/mediamtx.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mediamtx.org>\n- Repository: <https://github.com/bluenviron/mediamtx>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

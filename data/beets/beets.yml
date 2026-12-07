@@ -1,0 +1,11 @@
+name: "Beets"
+description: "A music library manager that tags files using the MusicBrainz database. It runs from the command line and also offers a web interface."
+source_url: "https://beets.io/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/beets.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://beets.io/>\n- Repository: <https://github.com/beetbox/beets>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

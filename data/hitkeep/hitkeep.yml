@@ -1,0 +1,10 @@
+name: "HitKeep"
+description: "Website analytics that respects privacy, including funnels, conversion goals, online store tracking and shared team accounts, distributed as one binary with an embedded DuckDB database."
+source_url: "https://hitkeep.com/"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/hitkeep.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hitkeep.com/>\n- Repository: <https://github.com/HitKeep/hitkeep>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

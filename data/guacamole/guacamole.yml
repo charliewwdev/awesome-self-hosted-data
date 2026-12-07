@@ -1,0 +1,10 @@
+name: "Guacamole"
+description: "Gateway that lets users reach remote desktops through a web browser with no client software, using protocols such as VNC, RDP and SSH."
+source_url: "https://guacamole.apache.org"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/guacamole.apache.org.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://guacamole.apache.org>\n- Repository: <https://github.com/apache/guacamole-server>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

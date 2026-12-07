@@ -1,0 +1,10 @@
+name: "Bookwyrm"
+description: "A social network for readers, where members track what they read, discuss books, write reviews and find new titles to pick up."
+source_url: "https://joinbookwyrm.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/joinbookwyrm.com.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Links\n\n- Website: <https://joinbookwyrm.com/>\n"
+updated_at: "2026-12-07 18:04"

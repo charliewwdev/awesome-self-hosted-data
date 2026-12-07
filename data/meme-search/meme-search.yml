@@ -1,0 +1,10 @@
+name: "Meme Search"
+description: "A search tool for meme collections. It reads each image with a vision-language model to produce a description, then indexes it so people can find memes by meaning or keyword."
+source_url: "https://github.com/neonwatty/meme-search"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/neonwatty/meme-search>\n- Repository: <https://github.com/meme-search/meme-search>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Ombi"
+description: "A request system for media servers where users ask for movies and shows, which then get passed to download managers such as Sonarr."
+source_url: "https://ombi.io/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/ombi.io.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ombi.io/>\n- Repository: <https://github.com/Ombi-app/Ombi>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

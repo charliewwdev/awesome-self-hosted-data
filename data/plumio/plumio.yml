@@ -1,0 +1,11 @@
+name: "plumio"
+description: "A Markdown note-taking app with a live preview pane, encrypted documents, and support for multiple users and organizations, for people who want private notes on their own server."
+source_url: "https://plumio.app/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/plumio.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plumio.app/>\n- Repository: <https://github.com/albertasaftei/plumio>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

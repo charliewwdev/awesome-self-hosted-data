@@ -1,0 +1,10 @@
+name: "Mataroa"
+description: "Blogging platform with a bare-bones design, meant for writers who want plain pages and little decoration."
+source_url: "https://mataroa.blog/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/mataroa.blog.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mataroa.blog/>\n- Repository: <https://github.com/mataroablog/mataroa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

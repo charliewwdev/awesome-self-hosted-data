@@ -1,0 +1,10 @@
+name: "SyncMarks"
+description: "Service that keeps bookmarks in sync across Edge, Firefox and Chromium browsers and lets you manage them from one place on your own server."
+source_url: "https://codeberg.org/Offerel/SyncMarks-Webapp"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/codeberg.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://codeberg.org/Offerel/SyncMarks-Webapp>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

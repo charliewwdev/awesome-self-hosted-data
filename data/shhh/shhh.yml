@@ -1,0 +1,10 @@
+name: "Shhh"
+description: "A service for sharing secrets through links protected by a passphrase and an expiration date, so they stay out of email and chat logs."
+source_url: "https://github.com/smallwat3r/shhh"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/smallwat3r/shhh>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

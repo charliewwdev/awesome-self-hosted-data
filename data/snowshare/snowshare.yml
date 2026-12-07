@@ -1,0 +1,11 @@
+name: "snowshare"
+description: "Platform to share files and links, with URL shortener, code snippet sharing, uploads, adjustable expiry, privacy controls and QR codes."
+source_url: "https://github.com/TuroYT/snowshare"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "url-shortener"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/TuroYT/snowshare>\n\nLicense: CC0-1.0.\n"
+updated_at: "2026-12-07 18:04"

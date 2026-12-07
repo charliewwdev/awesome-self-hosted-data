@@ -1,0 +1,11 @@
+name: "ManageMeals"
+description: "Recipe organizer that imports recipes from URLs and keeps them tidy, free of ads and filler text."
+source_url: "https://managemeals.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "recipes"
+icon_url: "https://icons.duckduckgo.com/ip3/managemeals.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://managemeals.com/>\n- Repository: <https://github.com/managemeals/manage-meals-web>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Turtl"
+description: "Private note-taking application and personal database. Content is encrypted so that only the user can read the stored notes."
+source_url: "https://turtlapp.com/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/turtlapp.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://turtlapp.com/>\n- Repository: <https://github.com/turtl>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

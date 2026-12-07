@@ -1,0 +1,11 @@
+name: "Aleph"
+description: "A search platform for indexing large collections of documents such as PDF, Word and HTML plus tabular data like CSV, XLS and SQL. It was created with investigative journalism in mind."
+source_url: "https://aleph.occrp.org/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/aleph.occrp.org.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://aleph.occrp.org/>\n- Repository: <https://github.com/alephdata/aleph>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

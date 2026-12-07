@@ -1,0 +1,10 @@
+name: "Cloudreve"
+description: "A file management and sharing system that can store data across several storage providers, with a web interface for uploading and sharing."
+source_url: "https://cloudreve.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudreve.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cloudreve.org/>\n- Repository: <https://github.com/cloudreve/cloudreve>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

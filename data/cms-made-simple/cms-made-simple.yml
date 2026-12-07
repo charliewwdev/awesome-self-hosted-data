@@ -1,0 +1,10 @@
+name: "CMS Made Simple"
+description: "A content management system for website content, scaling from small business sites to larger corporate ones."
+source_url: "https://www.cmsmadesimple.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cmsmadesimple.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.cmsmadesimple.org/>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

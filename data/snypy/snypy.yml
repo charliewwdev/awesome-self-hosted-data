@@ -1,0 +1,10 @@
+name: "SnyPy"
+description: "A code snippet manager that runs on your own premises, for developers who want to store and look up reusable snippets privately."
+source_url: "https://snypy.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/snypy.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://snypy.com>\n- Repository: <https://github.com/snypy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

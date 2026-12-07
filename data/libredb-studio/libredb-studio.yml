@@ -1,0 +1,11 @@
+name: "LibreDB Studio"
+description: "SQL workspace in the browser covering PostgreSQL, MySQL, MongoDB and Redis among others. Provides single sign-on, audit logging, entity-relationship diagrams, and AI assistance if you supply your own API key."
+source_url: "https://libredb.org"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "databases"
+icon_url: "https://icons.duckduckgo.com/ip3/libredb.org.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://libredb.org>\n- Repository: <https://github.com/libredb/libredb-studio>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

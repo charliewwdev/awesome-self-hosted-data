@@ -1,0 +1,10 @@
+name: "Gitea"
+description: "Self-hosted service for software teams that hosts Git repositories and adds pull request review, collaboration tools, packages and built-in CI/CD."
+source_url: "https://gitea.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gitea.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gitea.com>\n- Repository: <https://github.com/go-gitea/gitea>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

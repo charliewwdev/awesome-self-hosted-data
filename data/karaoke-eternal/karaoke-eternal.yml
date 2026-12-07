@@ -1,0 +1,11 @@
+name: "Karaoke Eternal"
+description: "Server for karaoke parties: guests use a phone browser to search for songs and add them to the queue. The player also runs in a browser and plays MP3+G and MP4 files with WebGL visualizations."
+source_url: "https://www.karaoke-eternal.com"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/www.karaoke-eternal.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.karaoke-eternal.com>\n- Repository: <https://github.com/bhj/KaraokeEternal>\n\nLicense: ISC.\n"
+updated_at: "2026-12-07 18:04"

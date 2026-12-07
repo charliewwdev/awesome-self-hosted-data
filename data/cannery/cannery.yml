@@ -1,0 +1,10 @@
+name: "Cannery"
+description: "An application for keeping track of firearms and ammunition inventory for their owners."
+source_url: "https://cannery.app"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cannery.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cannery.app>\n- Repository: <https://gitlab.com/shibaobun/cannery>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Websoft9"
+description: "Application hosting platform for cloud and home servers, driven by GitOps, with one-click deployment of more than 200 apps."
+source_url: "https://www.websoft9.com"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.websoft9.com.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.websoft9.com>\n- Repository: <https://github.com/Websoft9/websoft9>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

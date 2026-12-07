@@ -1,0 +1,11 @@
+name: "1time"
+description: "Tool for sharing a secret such as a file, password or API key through a single-use link. Content is encrypted in the browser, and the link stops working after a chosen number of opens."
+source_url: "https://1time.io"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/1time.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://1time.io>\n- Repository: <https://github.com/shingrus/1time.io>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

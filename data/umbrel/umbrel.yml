@@ -1,0 +1,10 @@
+name: "Umbrel"
+description: "Operating system for a home server that runs self-hosted apps. Supported hardware includes the Raspberry Pi 4, and it also installs on machines running Ubuntu or Debian."
+source_url: "https://umbrel.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/umbrel.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Links\n\n- Website: <https://umbrel.com/>\n"
+updated_at: "2026-12-07 18:04"

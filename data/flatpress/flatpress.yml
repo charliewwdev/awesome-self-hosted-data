@@ -1,0 +1,10 @@
+name: "FlatPress"
+description: "A blogging engine that stores content in flat files instead of a database, making it quick to set up on basic web hosting."
+source_url: "https://flatpress.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/flatpress.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flatpress.org/>\n- Repository: <https://github.com/flatpressblog/flatpress>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

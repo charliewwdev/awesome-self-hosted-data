@@ -1,0 +1,10 @@
+name: "DietPi"
+description: "A stripped-down Debian-based operating system for single-board computers, with a menu for installing and managing home server software on small devices."
+source_url: "https://dietpi.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/dietpi.com.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dietpi.com/>\n- Repository: <https://github.com/MichaIng/DietPi>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

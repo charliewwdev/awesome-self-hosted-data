@@ -1,0 +1,10 @@
+name: "Directory Lister"
+description: "A PHP script that displays the contents of a web server directory and its subfolders in a browsable page, so visitors can navigate and download files."
+source_url: "https://www.directorylister.com/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.directorylister.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.directorylister.com/>\n- Repository: <https://github.com/DirectoryLister/DirectoryLister>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

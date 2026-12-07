@@ -1,0 +1,10 @@
+name: "Listmonk"
+description: "Manager for newsletters and mailing lists designed for high volumes of mail, with a dashboard for campaigns and subscribers."
+source_url: "https://listmonk.app/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/listmonk.app.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://listmonk.app/>\n- Repository: <https://github.com/knadh/listmonk>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

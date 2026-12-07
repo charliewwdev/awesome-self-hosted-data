@@ -1,0 +1,10 @@
+name: "SyncTube"
+description: "Application for watching videos together with friends while chatting. It is meant as a small, quick-to-set-up alternative to CyTube."
+source_url: "https://github.com/RblSb/SyncTube"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/RblSb/SyncTube>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

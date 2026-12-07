@@ -1,0 +1,44 @@
+- id: analytics
+  name: "Analytics"
+- id: automation-and-workflows
+  name: "Automation & Workflows"
+- id: backup
+  name: "Backup"
+- id: blogging-and-cms
+  name: "Blogging & CMS"
+- id: bookmarks-and-read-later
+  name: "Bookmarks & Read Later"
+- id: calendar-and-contacts
+  name: "Calendar & Contacts"
+- id: communication-and-chat
+  name: "Communication & Chat"
+- id: document-management
+  name: "Document Management"
+- id: e-commerce
+  name: "E-commerce"
+- id: email
+  name: "Email"
+- id: feed-readers
+  name: "Feed Readers"
+- id: file-sync-and-sharing
+  name: "File Sync & Sharing"
+- id: media-streaming
+  name: "Media Streaming"
+- id: monitoring-and-status-pages
+  name: "Monitoring & Status Pages"
+- id: notes-and-wikis
+  name: "Notes & Wikis"
+- id: password-managers
+  name: "Password Managers"
+- id: photo-and-video-galleries
+  name: "Photo & Video Galleries"
+- id: project-management
+  name: "Project Management"
+- id: software-development
+  name: "Software Development"
+- id: dashboards-and-home-automation
+  name: "Dashboards & Home Automation"
+- id: office-and-productivity
+  name: "Office & Productivity"
+- id: security-and-identity
+  name: "Security & Identity"

@@ -1,0 +1,11 @@
+name: "MeiliSearch"
+description: "A full-text search engine with an HTTP API that returns results as the user types and tolerates spelling mistakes. Developers add it to websites and apps for search."
+source_url: "https://www.meilisearch.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/www.meilisearch.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.meilisearch.com>\n- Repository: <https://github.com/meilisearch/meilisearch>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

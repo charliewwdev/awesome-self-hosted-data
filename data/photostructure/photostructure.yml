@@ -1,0 +1,11 @@
+name: "PhotoStructure"
+description: "A photo and video manager that sorts a family's library automatically into a website, running through Docker, Node.js or native desktop installers."
+source_url: "https://photostructure.com/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/photostructure.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Links\n\n- Website: <https://photostructure.com/>\n"
+updated_at: "2026-12-07 18:04"

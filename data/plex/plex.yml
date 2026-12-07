@@ -1,0 +1,10 @@
+name: "Plex"
+description: "A home media system where a central server organizes a personal library of video and audio and plays it on many client devices."
+source_url: "https://www.plex.tv/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plex.tv.ico"
+markdown: "## Links\n\n- Website: <https://www.plex.tv/>\n"
+updated_at: "2026-12-07 18:04"

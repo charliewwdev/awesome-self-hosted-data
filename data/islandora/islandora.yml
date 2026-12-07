@@ -1,0 +1,11 @@
+name: "Islandora"
+description: "Drupal-based framework for browsing and managing digital repositories built on Fedora, used by libraries, archives and cultural institutions."
+source_url: "https://www.islandora.ca/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/www.islandora.ca.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.islandora.ca/>\n- Repository: <https://github.com/Islandora/islandora>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

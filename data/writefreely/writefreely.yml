@@ -1,0 +1,11 @@
+name: "WriteFreely"
+description: "Writing software for running a minimalist blog or a whole community of writers, with federation so posts can be followed from other servers."
+source_url: "https://writefreely.org"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/writefreely.org.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://writefreely.org>\n- Repository: <https://github.com/writefreely/writefreely>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

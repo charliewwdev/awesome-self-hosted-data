@@ -1,0 +1,10 @@
+name: "d9"
+description: "A fork of Directus that turns SQL databases into secured APIs through an admin interface, working as a data platform and headless CMS."
+source_url: "https://d9.webcapsule.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/d9.webcapsule.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://d9.webcapsule.io>\n- Repository: <https://github.com/LaWebcapsule/d9>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

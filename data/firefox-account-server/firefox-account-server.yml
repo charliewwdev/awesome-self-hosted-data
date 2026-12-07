@@ -1,0 +1,10 @@
+name: "Firefox Account Server"
+description: "The server software behind Firefox accounts, letting you host your own account service for browser sync and related features."
+source_url: "https://mozilla-services.readthedocs.io/en/latest/howtos/run-fxa.html"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/mozilla-services.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mozilla-services.readthedocs.io/en/latest/howtos/run-fxa.html>\n- Repository: <https://github.com/mozilla/fxa>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

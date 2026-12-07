@@ -1,0 +1,11 @@
+name: "egroupware"
+description: "A groupware suite combining calendars, address books, notes, project management, CRM, knowledge management, a wiki and a CMS for teams."
+source_url: "https://www.egroupware.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/www.egroupware.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.egroupware.org/>\n- Repository: <https://github.com/EGroupware/egroupware>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

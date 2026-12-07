@@ -1,0 +1,11 @@
+name: "Outline"
+description: "A wiki for teams to write and organize shared knowledge, with an editor and an extensible set of integrations."
+source_url: "https://www.getoutline.com/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "source-available"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getoutline.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Links\n\n- Website: <https://www.getoutline.com/>\n- Repository: <https://github.com/outline/outline>\n\nLicense: BUSL-1.1.\n"
+updated_at: "2026-12-07 18:04"

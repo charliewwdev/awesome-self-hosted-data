@@ -1,0 +1,11 @@
+name: "TrackWatch"
+description: "Tracks new music releases from artists followed on Spotify and sends email notifications. It also builds discographies and cleans up ghost tracks."
+source_url: "https://trackwatch.emlopezr.com"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/trackwatch.emlopezr.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://trackwatch.emlopezr.com>\n- Repository: <https://github.com/emlopezr/trackwatch>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

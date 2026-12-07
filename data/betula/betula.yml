@@ -1,0 +1,12 @@
+name: "Betula"
+description: "A bookmark manager for a single user that federates over the Fediverse and keeps archived copies of saved pages."
+source_url: "https://joinbetula.org"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/joinbetula.org.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://joinbetula.org>\n- Repository: <https://codeberg.org/bouncepaw/betula>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Wayback"
+description: "Tool collection that saves copies of web pages to services like the Internet Archive and archive.today, to IPFS, or to local storage."
+source_url: "https://github.com/wabarc/wayback"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/wabarc/wayback>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

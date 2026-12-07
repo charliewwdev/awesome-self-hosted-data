@@ -1,0 +1,10 @@
+name: "Socioboard"
+description: "A social media management and reporting platform that supports nine social networks out of the box."
+source_url: "https://github.com/Socioboard-developers/Socioboard-5.0"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Socioboard-developers/Socioboard-5.0>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

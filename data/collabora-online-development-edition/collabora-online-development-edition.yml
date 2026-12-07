@@ -1,0 +1,10 @@
+name: "Collabora Online Development Edition"
+description: "A LibreOffice-based online office suite for editing documents, spreadsheets and presentations in major formats, which you can embed in your infrastructure."
+source_url: "https://www.collaboraonline.com/code/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.collaboraonline.com.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.collaboraonline.com/code/>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

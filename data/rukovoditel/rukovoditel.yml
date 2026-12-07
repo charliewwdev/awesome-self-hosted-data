@@ -1,0 +1,10 @@
+name: "Rukovoditel"
+description: "A web-based project management application that administrators can configure to match their own processes."
+source_url: "https://www.rukovoditel.net/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rukovoditel.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.rukovoditel.net/>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

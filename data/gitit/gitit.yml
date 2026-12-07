@@ -1,0 +1,11 @@
+name: "Gitit"
+description: "Wiki that keeps its pages and uploads in a Git repository, so they can be changed from the web interface or with ordinary version control tools."
+source_url: "https://github.com/jgm/gitit"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Haskell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jgm/gitit>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

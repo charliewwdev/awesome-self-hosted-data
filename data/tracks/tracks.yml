@@ -1,0 +1,10 @@
+name: "Tracks"
+description: "Web application supporting the GTD workflow devised by David Allen: capture tasks, sort them into contexts and review them."
+source_url: "https://github.com/TracksApp/tracks"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/TracksApp/tracks>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

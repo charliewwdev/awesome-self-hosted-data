@@ -1,0 +1,11 @@
+name: "monetr"
+description: "A budgeting application centered on planning for recurring expenses, so users can see how much to set aside before each bill falls due."
+source_url: "https://monetr.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/monetr.app.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://monetr.app/>\n- Repository: <https://github.com/monetr/monetr>\n\nLicense: FSL-1.1-MIT.\n"
+updated_at: "2026-12-07 18:04"

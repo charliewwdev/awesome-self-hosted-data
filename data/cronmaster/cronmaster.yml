@@ -1,0 +1,10 @@
+name: "Cronmaster"
+description: "A web interface for managing cron jobs, using human-readable syntax and providing live logging and a log history for each job."
+source_url: "https://github.com/fccview/cronmaster"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/fccview/cronmaster>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

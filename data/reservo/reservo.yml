@@ -1,0 +1,10 @@
+name: "Reservo"
+description: "An image hosting script with CDN support, paid account upgrades, ad placements and drag and drop uploads."
+source_url: "https://reservo.co"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/reservo.co.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://reservo.co>\n"
+updated_at: "2026-12-07 18:04"

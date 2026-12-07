@@ -1,0 +1,10 @@
+name: "Tinode"
+description: "Instant messaging platform with a Go backend. Clients exist for iOS, Android and the web, plus a scriptable command line client and support for chatbots."
+source_url: "https://github.com/tinode"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/tinode>\n- Repository: <https://github.com/tinode/chat>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

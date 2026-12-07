@@ -1,0 +1,10 @@
+name: "OpenWA"
+description: "Gateway that turns WhatsApp messaging into a REST API, with a browser dashboard, sessions for several accounts and webhook notifications for developers."
+source_url: "https://www.open-wa.org"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.open-wa.org.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.open-wa.org>\n- Repository: <https://github.com/rmyndharis/OpenWA>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

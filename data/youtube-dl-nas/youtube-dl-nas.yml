@@ -1,0 +1,10 @@
+name: "youtube-dl-nas"
+description: "Download queue for yt-dlp that requires login, covering video, audio and subtitles. It keeps history, supports sharing from mobile and manages files on a NAS."
+source_url: "https://hyeonsangjeon.github.io/youtube-dl-nas/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/hyeonsangjeon.github.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hyeonsangjeon.github.io/youtube-dl-nas/>\n- Repository: <https://github.com/hyeonsangjeon/youtube-dl-nas>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "BTCPay Server"
+description: "A payment processor for Bitcoin and other cryptocurrencies that merchants host themselves to accept payments without a third party."
+source_url: "https://btcpayserver.org/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/btcpayserver.org.ico"
+markdown: "## Details\n\n- Language: C#\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://btcpayserver.org/>\n- Repository: <https://github.com/btcpayserver/btcpayserver>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

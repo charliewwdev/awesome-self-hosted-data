@@ -1,0 +1,11 @@
+name: "Freepbx"
+description: "A web interface for configuring and managing the Asterisk telephony system, used to set up extensions, trunks and call routing."
+source_url: "https://www.freepbx.org"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "voip"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freepbx.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.freepbx.org>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

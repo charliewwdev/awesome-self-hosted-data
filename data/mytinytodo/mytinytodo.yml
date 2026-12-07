@@ -1,0 +1,10 @@
+name: "myTinyTodo"
+description: "A to-do list manager written in PHP with jQuery, storing data in SQLite or MySQL and following the Getting Things Done approach for personal task tracking."
+source_url: "https://www.mytinytodo.net/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mytinytodo.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mytinytodo.net/>\n- Repository: <https://github.com/maxpozdeev/mytinytodo>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

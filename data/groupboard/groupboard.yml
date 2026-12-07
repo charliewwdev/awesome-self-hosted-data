@@ -1,0 +1,10 @@
+name: "Groupboard"
+description: "Browser-based collaboration space combining a shared whiteboard, audio and video calls, screen sharing and co-editing of code, with optional recording and replay of sessions."
+source_url: "https://www.groupboard.com/products/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.groupboard.com.ico"
+markdown: "## Links\n\n- Website: <https://www.groupboard.com/products/>\n"
+updated_at: "2026-12-07 18:04"

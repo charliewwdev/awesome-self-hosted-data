@@ -1,0 +1,11 @@
+name: "Overleaf"
+description: "A web-based editor for LaTeX documents that several authors can edit together, used by students and researchers writing papers."
+source_url: "https://www.overleaf.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/www.overleaf.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.overleaf.com/>\n- Repository: <https://github.com/overleaf/overleaf>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

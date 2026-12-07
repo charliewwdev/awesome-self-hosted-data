@@ -1,0 +1,10 @@
+name: "Cockpit"
+description: "A content platform for managing any kind of structured content that other sites and applications can read through an API."
+source_url: "https://getcockpit.com"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/getcockpit.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getcockpit.com>\n- Repository: <https://github.com/Cockpit-HQ/Cockpit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Tiny Tiny RSS"
+description: "Web-based reader and aggregator for RSS and Atom news feeds, which you host yourself and read from any browser."
+source_url: "https://tt-rss.org"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tt-rss.org.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tt-rss.org>\n- Repository: <https://github.com/tt-rss/tt-rss>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

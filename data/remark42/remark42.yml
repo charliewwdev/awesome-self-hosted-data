@@ -1,0 +1,10 @@
+name: "remark42"
+description: "A comment engine for blogs and articles that can be embedded on a page and is built not to track its readers."
+source_url: "https://remark42.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/remark42.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://remark42.com/>\n- Repository: <https://github.com/umputun/remark42>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

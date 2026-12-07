@@ -1,0 +1,11 @@
+name: "Zenphoto"
+description: "Gallery and content management project for publishing photos and other media on a website."
+source_url: "https://www.zenphoto.org/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zenphoto.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.zenphoto.org/>\n- Repository: <https://github.com/zenphoto/zenphoto>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

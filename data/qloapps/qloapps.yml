@@ -1,0 +1,10 @@
+name: "QloApps"
+description: "A hotel reservation system and booking engine with a web interface, which hotels can customize for managing rooms and guest bookings."
+source_url: "https://qloapps.com/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/qloapps.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://qloapps.com/>\n- Repository: <https://github.com/Qloapps/QloApps>\n\nLicense: OSL-3.0.\n"
+updated_at: "2026-12-07 18:04"

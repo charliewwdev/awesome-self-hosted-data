@@ -1,0 +1,11 @@
+name: "DailyTxT"
+description: "An encrypted diary web application for recording memories day by day, with search and encrypted file uploads."
+source_url: "https://github.com/PhiTux/DailyTxT"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/PhiTux/DailyTxT>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "OpenSlides"
+description: "A presentation and assembly system for running meetings, covering agenda management, motions and elections, with a projector view for the room."
+source_url: "https://openslides.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/openslides.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openslides.com/>\n- Repository: <https://github.com/OpenSlides/OpenSlides>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

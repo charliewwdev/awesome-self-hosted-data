@@ -1,0 +1,10 @@
+name: "MiroTalk P2P"
+description: "A real-time video conferencing app that connects participants directly, with support for resolutions up to 4K at 60 frames per second and use in common browsers."
+source_url: "https://p2p.mirotalk.com"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/p2p.mirotalk.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://p2p.mirotalk.com>\n- Repository: <https://github.com/miroslavpejic85/mirotalk>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

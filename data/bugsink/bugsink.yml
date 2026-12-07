@@ -1,0 +1,10 @@
+name: "Bugsink"
+description: "An error tracking service that collects application errors as they happen and shows the details in one place, with setup instructions included."
+source_url: "https://www.bugsink.com/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bugsink.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Links\n\n- Website: <https://www.bugsink.com/>\n"
+updated_at: "2026-12-07 18:04"

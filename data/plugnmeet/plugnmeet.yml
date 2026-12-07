@@ -1,0 +1,10 @@
+name: "plugNmeet"
+description: "A web conferencing system for hosting online meetings and webinars in the browser, built to handle many participants and deployable on an organization's own servers."
+source_url: "https://www.plugnmeet.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plugnmeet.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.plugnmeet.org/>\n- Repository: <https://github.com/mynaparrot/plugNmeet-server>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

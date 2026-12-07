@@ -1,0 +1,10 @@
+name: "Virola Messenger"
+description: "Team chat and collaboration app with direct and group rooms, always-on voice and video meetings, file sharing, and issue tracking on a built-in task board."
+source_url: "https://virola.io/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/virola.io.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Links\n\n- Website: <https://virola.io/>\n"
+updated_at: "2026-12-07 18:04"

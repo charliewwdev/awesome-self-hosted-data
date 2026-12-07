@@ -1,0 +1,10 @@
+name: "GitProxy"
+description: "Proxy placed in front of Git remotes that enforces rules and workflows on every push to check compliance, working over HTTP, HTTPS and SSH and including security scanning."
+source_url: "https://git-proxy.finos.org/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git-proxy.finos.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git-proxy.finos.org/>\n- Repository: <https://github.com/finos/git-proxy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

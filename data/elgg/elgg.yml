@@ -1,0 +1,10 @@
+name: "Elgg"
+description: "A social networking engine for building community sites, with a plugin system that organizations use to create their own member networks."
+source_url: "https://elgg.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/elgg.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://elgg.org/>\n- Repository: <https://github.com/Elgg/Elgg>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

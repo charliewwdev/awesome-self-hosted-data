@@ -1,0 +1,10 @@
+name: "Chitchatter"
+description: "A peer-to-peer chat application that needs no central server, is decentralized and keeps no lasting history of conversations."
+source_url: "https://chitchatter.im/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/chitchatter.im.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chitchatter.im/>\n- Repository: <https://github.com/jeremyckahn/chitchatter>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

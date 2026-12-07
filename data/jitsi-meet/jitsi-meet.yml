@@ -1,0 +1,10 @@
+name: "Jitsi Meet"
+description: "WebRTC video conferencing application that uses the Jitsi Videobridge to host meetings with many participants directly in a browser."
+source_url: "https://jitsi.org/Projects/JitsiMeet"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jitsi.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jitsi.org/Projects/JitsiMeet>\n- Repository: <https://github.com/jitsi/jitsi-meet>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

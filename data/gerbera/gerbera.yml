@@ -1,0 +1,11 @@
+name: "Gerbera"
+description: "A UPnP media server that streams digital media over a home network to compatible devices for playback."
+source_url: "https://gerbera.io/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/gerbera.io.ico"
+markdown: "## Details\n\n- Language: C++\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gerbera.io/>\n- Repository: <https://github.com/gerbera/gerbera>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Syncthing"
+description: "Peer-to-peer file synchronization tool. Devices exchange files directly with each other, so no central server is needed to keep folders in step."
+source_url: "https://syncthing.net/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/syncthing.net.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://syncthing.net/>\n- Repository: <https://github.com/syncthing/syncthing>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

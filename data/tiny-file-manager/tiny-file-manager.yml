@@ -1,0 +1,10 @@
+name: "Tiny File Manager"
+description: "Web-based file manager written in PHP that fits in a single file. Drop it on a server to browse, upload, edit and move files through a browser."
+source_url: "https://tinyfilemanager.github.io"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyfilemanager.github.io.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tinyfilemanager.github.io>\n- Repository: <https://github.com/prasathmani/tinyfilemanager>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

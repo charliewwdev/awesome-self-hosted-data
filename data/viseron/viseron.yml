@@ -1,0 +1,10 @@
+name: "Viseron"
+description: "Local network video recorder with computer vision. It offers object detection, motion detection and face recognition for monitoring a home or office."
+source_url: "https://viseron.netlify.app/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/viseron.netlify.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://viseron.netlify.app/>\n- Repository: <https://github.com/roflcoopter/viseron>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

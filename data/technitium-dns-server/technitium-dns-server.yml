@@ -1,0 +1,11 @@
+name: "Technitium DNS Server"
+description: "DNS server that can act as both authoritative and recursive resolver, and includes ad blocking. Network administrators run it for their home or office."
+source_url: "https://technitium.com/dns/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "dns"
+icon_url: "https://icons.duckduckgo.com/ip3/technitium.com.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://technitium.com/dns/>\n- Repository: <https://github.com/TechnitiumSoftware/DnsServer>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

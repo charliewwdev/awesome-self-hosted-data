@@ -1,0 +1,11 @@
+name: "Postfix"
+description: "A mail transfer agent that routes and delivers email over SMTP, written as an alternative to Sendmail with an emphasis on security and straightforward administration."
+source_url: "http://www.postfix.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.postfix.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://www.postfix.org/>\n\nLicense: IPL-1.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Yeti-Switch"
+description: "Class 4 softswitch and session border controller for carrying transit voice traffic. Billing and routing are built in, and it offers a REST API."
+source_url: "https://yeti-switch.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "voip"
+icon_url: "https://icons.duckduckgo.com/ip3/yeti-switch.org.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yeti-switch.org/>\n- Repository: <https://github.com/yeti-switch>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

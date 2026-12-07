@@ -1,0 +1,39 @@
+company_name: "Awesome Self-Hosted"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome Self-Hosted"
+initial_prompt: "A curated directory of software you can install and run on your own server: file sync, media, notes, chat, monitoring, automation, password managers and more, with license, language and repository where each project publishes them. Categories: Analytics, Automation & Workflows, Backup, Blogging & CMS, Bookmarks & Read Later, Calendar & Contacts, Communication & Chat, Document Management, E-commerce, Email, Feed Readers, File Sync & Sharing, Media Streaming, Monitoring & Status Pages, Notes & Wikis, Password Managers, Photo & Video Galleries, Project Management, Software Development, Dashboards & Home Automation, Office & Productivity, Security & Identity. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-self-hosted-website"
+company_website: "https://self-hosted.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+  homepage:
+    hero_enabled: true
+    hero_badge_text: "Self-Hosted Software"
+    hero_title: "Run It on"
+    hero_title_gradient: "Your Own Server"
+    hero_description: "A curated directory of software you can install and run on your own server: file sync, media, notes, chat, monitoring, automation, password managers and more, with license, language and repository where each project publishes them."
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0
+activity_sync:
+  mode: pull

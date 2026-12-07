@@ -1,0 +1,12 @@
+name: "Emby"
+description: "A home media server that streams a personal library of video and music to many devices, including DLNA and Chromecast-style players."
+source_url: "https://emby.media/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "music"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/emby.media.ico"
+markdown: "## Details\n\n- Language: C#\n\n## Links\n\n- Website: <https://emby.media/>\n"
+updated_at: "2026-12-07 18:04"

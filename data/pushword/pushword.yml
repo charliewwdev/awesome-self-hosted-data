@@ -1,0 +1,10 @@
+name: "Pushword"
+description: "CMS built with Symfony where pages are written in Markdown and themed with Twig; content can optionally be kept as flat files in Git."
+source_url: "https://pushword.piedweb.com"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pushword.piedweb.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pushword.piedweb.com>\n- Repository: <https://github.com/Pushword/Pushword>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

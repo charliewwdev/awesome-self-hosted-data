@@ -1,0 +1,11 @@
+name: "Socialhome"
+description: "A federated social network engine and profile builder that connects with other decentralized networks."
+source_url: "https://socialhome.network"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/socialhome.network.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://socialhome.network>\n- Repository: <https://github.com/jaywink/socialhome>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

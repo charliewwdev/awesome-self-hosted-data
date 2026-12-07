@@ -1,0 +1,11 @@
+name: "Amgix"
+description: "A hybrid search engine that combines several retrieval methods and is meant to be deployed flexibly while coping with inconsistent, untidy source data."
+source_url: "https://amgix.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/amgix.io.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://amgix.io>\n- Repository: <https://github.com/amgix/amgix-server>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

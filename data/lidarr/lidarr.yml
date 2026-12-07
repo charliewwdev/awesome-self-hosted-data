@@ -1,0 +1,11 @@
+name: "Lidarr"
+description: "Manager for music collections aimed at Usenet and BitTorrent users, tracking wanted artists and albums and automating their retrieval."
+source_url: "https://lidarr.audio/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/lidarr.audio.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lidarr.audio/>\n- Repository: <https://github.com/Lidarr/Lidarr>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

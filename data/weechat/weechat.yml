@@ -1,0 +1,10 @@
+name: "Weechat"
+description: "Extensible chat client that runs in the terminal, mostly used for IRC and light on resources."
+source_url: "https://weechat.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/weechat.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://weechat.org/>\n- Repository: <https://github.com/weechat/weechat>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

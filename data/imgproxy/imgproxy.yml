@@ -1,0 +1,10 @@
+name: "imgproxy"
+description: "Standalone server that resizes and converts remote images on demand, so applications can serve differently sized pictures without storing each variant."
+source_url: "https://imgproxy.net/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/imgproxy.net.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://imgproxy.net/>\n- Repository: <https://github.com/imgproxy/imgproxy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

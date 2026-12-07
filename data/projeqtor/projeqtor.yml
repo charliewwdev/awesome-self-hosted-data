@@ -1,0 +1,10 @@
+name: "ProjeQtOr"
+description: "A multi-user project management system covering the phases of a project, used by teams that need planning, tracking and reporting in one place."
+source_url: "https://www.projeqtor.com/fr/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.projeqtor.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.projeqtor.com/fr/>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

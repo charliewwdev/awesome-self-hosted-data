@@ -1,0 +1,10 @@
+name: "Screego"
+description: "A screen sharing tool that lets a user show their screen to one or several people through a web browser."
+source_url: "https://screego.net"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/screego.net.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://screego.net>\n- Repository: <https://github.com/screego/server>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

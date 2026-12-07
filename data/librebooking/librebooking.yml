@@ -1,0 +1,10 @@
+name: "LibreBooking"
+description: "Resource scheduling application where organizations manage reservations for rooms, equipment and other shared items, with an interface that works on mobile and can be extended."
+source_url: "https://librebooking.readthedocs.io/"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/librebooking.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://librebooking.readthedocs.io/>\n- Repository: <https://github.com/LibreBooking/librebooking>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

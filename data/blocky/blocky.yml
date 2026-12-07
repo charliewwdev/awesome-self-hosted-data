@@ -1,0 +1,11 @@
+name: "blocky"
+description: "A DNS proxy that blocks advertising domains for a local network, with many configuration options, and is used as an alternative to other network-wide blockers."
+source_url: "https://0xerr0r.github.io/blocky/latest/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "dns"
+icon_url: "https://icons.duckduckgo.com/ip3/0xerr0r.github.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://0xerr0r.github.io/blocky/latest/>\n- Repository: <https://github.com/0xERR0R/blocky>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

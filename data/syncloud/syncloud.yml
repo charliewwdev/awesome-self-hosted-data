@@ -1,0 +1,10 @@
+name: "Syncloud"
+description: "Operating system for hosting apps like Nextcloud, Jellyfin and Paperless, with an app catalog and updates applied automatically. It also configures HTTPS, a domain and access from outside without needing a public IP."
+source_url: "https://syncloud.org/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/syncloud.org.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://syncloud.org/>\n- Repository: <https://github.com/syncloud/platform>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

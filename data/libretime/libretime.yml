@@ -1,0 +1,11 @@
+name: "LibreTime"
+description: "Radio broadcast management system for scheduling and streaming programs over the web, forked from Airtime."
+source_url: "https://libretime.org"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/libretime.org.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://libretime.org>\n- Repository: <https://github.com/libretime/libretime>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

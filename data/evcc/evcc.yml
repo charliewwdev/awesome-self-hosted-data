@@ -1,0 +1,10 @@
+name: "evcc"
+description: "An extensible charge controller for electric vehicles that also manages home energy, coordinating charging with solar and tariff data."
+source_url: "https://evcc.io/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/evcc.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://evcc.io/>\n- Repository: <https://github.com/evcc-io/evcc>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

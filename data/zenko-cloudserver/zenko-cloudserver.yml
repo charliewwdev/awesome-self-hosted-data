@@ -1,0 +1,10 @@
+name: "Zenko CloudServer"
+description: "Server speaking the Amazon S3 API toward clients while keeping data in different storage backends, among them Azure and Google cloud services."
+source_url: "https://www.zenko.io/cloudserver"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zenko.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.zenko.io/cloudserver>\n- Repository: <https://github.com/scality/cloudserver>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

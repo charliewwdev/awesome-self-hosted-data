@@ -1,0 +1,10 @@
+name: "GlobaLeaks"
+description: "Whistleblowing software that lets organizations set up and run a secure platform for receiving confidential reports."
+source_url: "https://www.globaleaks.org/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.globaleaks.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.globaleaks.org/>\n- Repository: <https://github.com/globaleaks/globaleaks-whistleblowing-software>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

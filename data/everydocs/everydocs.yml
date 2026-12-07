@@ -1,0 +1,10 @@
+name: "EveryDocs"
+description: "Document management system for personal use, offering the basics for filing and storing your papers in digital form."
+source_url: "https://github.com/jonashellmann/everydocs-core"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jonashellmann/everydocs-core>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

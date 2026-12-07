@@ -1,0 +1,11 @@
+name: "Websurfx"
+description: "Metasearch engine that combines results from other search engines without ads, focusing on privacy and offering extensive customization. It is an alternative to SearX."
+source_url: "https://github.com/neon-mmd/websurfx"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/neon-mmd/websurfx>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

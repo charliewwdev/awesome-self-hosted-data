@@ -1,0 +1,11 @@
+name: "Docspell"
+description: "A document organizer and archive that tags scanned and uploaded files automatically, helping individuals and households search and file paperwork."
+source_url: "https://docspell.org"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/docspell.org.ico"
+markdown: "## Details\n\n- Language: Scala\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docspell.org>\n- Repository: <https://github.com/eikek/docspell>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

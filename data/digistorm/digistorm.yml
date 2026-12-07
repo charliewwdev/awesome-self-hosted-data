@@ -1,0 +1,10 @@
+name: "Digistorm"
+description: "A web app for running collaborative polls, quizzes, brainstorming sessions and word clouds with a group of participants. Documentation is in French."
+source_url: "https://digistorm.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/digistorm.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://digistorm.app/>\n- Repository: <https://codeberg.org/ladigitale/digistorm>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

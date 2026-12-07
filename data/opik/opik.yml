@@ -1,0 +1,10 @@
+name: "Opik"
+description: "A set of tools for observing, evaluating and testing LLM applications, helping developers check model outputs from development through production."
+source_url: "https://www.comet.com/site/products/opik/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.comet.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.comet.com/site/products/opik/>\n- Repository: <https://github.com/comet-ml/opik>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

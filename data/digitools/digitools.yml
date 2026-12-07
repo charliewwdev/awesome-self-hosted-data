@@ -1,0 +1,10 @@
+name: "Digitools"
+description: "A set of small web tools that support teaching sessions, whether held in person or remotely. Documentation is in French."
+source_url: "https://ladigitale.dev/digitools"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ladigitale.dev.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ladigitale.dev/digitools>\n- Repository: <https://codeberg.org/ladigitale/digitools>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Axigen"
+description: "Ready-to-run mail and messaging server aimed at small businesses, integration work and testing environments."
+source_url: "https://www.axigen.com/mail-server/free/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.axigen.com.ico"
+markdown: "## Links\n\n- Website: <https://www.axigen.com/mail-server/free/>\n"
+updated_at: "2026-12-07 18:04"

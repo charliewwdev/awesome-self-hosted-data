@@ -1,0 +1,11 @@
+name: "s3-orchestrator"
+description: "Layer that combines multiple cloud storage providers behind one S3 endpoint, replicating objects to several backends with read failover, usage quotas, envelope encryption and zstd compression."
+source_url: "https://s3-orchestrator.munchbox.cc"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/s3-orchestrator.munchbox.cc.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker, Debian package, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://s3-orchestrator.munchbox.cc>\n- Repository: <https://github.com/afreidah/s3-orchestrator>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Flagsmith"
+description: "A feature flag service made up of a dashboard, an API and SDKs, used by developers to toggle features in their applications."
+source_url: "https://flagsmith.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/flagsmith.com.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flagsmith.com>\n- Repository: <https://github.com/Flagsmith/flagsmith>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

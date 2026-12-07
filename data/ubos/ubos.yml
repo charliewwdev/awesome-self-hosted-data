@@ -1,0 +1,11 @@
+name: "UBOS"
+description: "Linux distribution for small personal servers and IoT devices. It installs and manages apps such as Jenkins, MediaWiki, ownCloud and WordPress with single commands."
+source_url: "https://ubos.net/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/ubos.net.ico"
+markdown: "## Details\n\n- Language: Perl\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ubos.net/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

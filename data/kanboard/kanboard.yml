@@ -1,0 +1,11 @@
+name: "Kanboard"
+description: "Kanban project management software that shows tasks as cards moving across a visual board for teams."
+source_url: "https://kanboard.org/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "kanban"
+icon_url: "https://icons.duckduckgo.com/ip3/kanboard.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kanboard.org/>\n- Repository: <https://github.com/kanboard/kanboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

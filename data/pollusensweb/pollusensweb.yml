@@ -1,0 +1,10 @@
+name: "polluSensWeb"
+description: "A browser-based tool that reads data from serial air quality sensors such as PM2.5 and VOC units, shows live charts, exports CSV files and can forward readings to webhooks."
+source_url: "https://wespeakenglish.github.io/polluSensWeb/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/wespeakenglish.github.io.ico"
+markdown: "## Details\n\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wespeakenglish.github.io/polluSensWeb/>\n- Repository: <https://github.com/WeSpeakEnglish/polluSensWeb>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

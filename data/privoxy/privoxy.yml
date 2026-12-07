@@ -1,0 +1,10 @@
+name: "Privoxy"
+description: "A non-caching web proxy that filters pages and HTTP headers to protect privacy, control access and strip ads and other unwanted content."
+source_url: "https://www.privoxy.org"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.privoxy.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.privoxy.org>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

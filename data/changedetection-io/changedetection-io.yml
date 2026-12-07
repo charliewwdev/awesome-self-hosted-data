@@ -1,0 +1,10 @@
+name: "changedetection.io"
+description: "A service that watches web pages and alerts you when their content changes, so you can follow updates to sites without checking them by hand."
+source_url: "https://changedetection.io/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/changedetection.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://changedetection.io/>\n- Repository: <https://github.com/dgtlmoon/changedetection.io>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

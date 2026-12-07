@@ -1,0 +1,10 @@
+name: "Squid"
+description: "A caching web proxy that supports HTTP, HTTPS and FTP and reduces bandwidth use by reusing frequently requested pages."
+source_url: "http://www.squid-cache.org/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.squid-cache.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://www.squid-cache.org/>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

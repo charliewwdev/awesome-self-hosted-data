@@ -1,0 +1,10 @@
+name: "october"
+description: "A content management system built on the Laravel PHP framework, used by developers to build and maintain websites."
+source_url: "https://octobercms.com/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/octobercms.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://octobercms.com/>\n"
+updated_at: "2026-12-07 18:04"

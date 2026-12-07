@@ -1,0 +1,10 @@
+name: "Servas"
+description: "Bookmark manager that organizes links with tags and groups and has a read-later list. Several users can share one instance, each with two-factor login, and Firefox and Chrome extensions exist."
+source_url: "https://github.com/beromir/Servas"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/beromir/Servas>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

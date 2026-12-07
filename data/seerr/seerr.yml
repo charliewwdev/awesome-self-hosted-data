@@ -1,0 +1,10 @@
+name: "Seerr"
+description: "A request manager for media libraries that works with Plex, Jellyfin and Emby servers, forked from Overseerr."
+source_url: "https://github.com/seerr-team/seerr"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/seerr-team/seerr>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Manifest"
+description: "An open-source gateway for language model calls that links AI agents and automated workflows to any provider, whether paid by subscription, by token or run locally."
+source_url: "https://manifest.build"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/manifest.build.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://manifest.build>\n- Repository: <https://github.com/mnfst/llm-gateway>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

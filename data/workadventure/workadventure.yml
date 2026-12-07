@@ -1,0 +1,10 @@
+name: "WorkAdventure"
+description: "Online space for virtual offices and conferences, styled like a 16-bit role-playing game. Participants move around a map and talk with people nearby."
+source_url: "https://workadventu.re"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/workadventu.re.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://workadventu.re>\n- Repository: <https://github.com/workadventure/workadventure>\n\nLicense: AGPL-3.0, Commons-Clause.\n"
+updated_at: "2026-12-07 18:04"

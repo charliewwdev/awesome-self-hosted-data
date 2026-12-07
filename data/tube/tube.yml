@@ -1,0 +1,10 @@
+name: "Tube"
+description: "Go application for publishing videos. Uploads are converted to MP4 with H.265 video and AAC audio; it has several collections and an RSS feed."
+source_url: "https://git.mills.io/prologic/tube"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git.mills.io.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git.mills.io/prologic/tube>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

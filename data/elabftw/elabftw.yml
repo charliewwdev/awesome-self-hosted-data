@@ -1,0 +1,10 @@
+name: "eLabFTW"
+description: "An electronic lab notebook for research labs to record experiments, look up reagents and protocols, apply trusted timestamps, and export or share records."
+source_url: "https://www.elabftw.net"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.elabftw.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.elabftw.net>\n- Repository: <https://github.com/elabftw/elabftw>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

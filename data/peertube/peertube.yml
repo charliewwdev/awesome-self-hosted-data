@@ -1,0 +1,10 @@
+name: "PeerTube"
+description: "A decentralized video platform that uses peer-to-peer delivery through BitTorrent in the web browser, so viewers help share the load."
+source_url: "https://joinpeertube.org/en/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/joinpeertube.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://joinpeertube.org/en/>\n- Repository: <https://github.com/Chocobozzz/PeerTube>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

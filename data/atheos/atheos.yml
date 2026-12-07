@@ -1,0 +1,10 @@
+name: "Atheos"
+description: "A web-based IDE framework with small resource needs, continuing the Codiad project, for editing code in a browser from any machine."
+source_url: "https://www.atheos.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atheos.io.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.atheos.io>\n- Repository: <https://github.com/Atheos/Atheos>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

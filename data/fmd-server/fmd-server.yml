@@ -1,0 +1,10 @@
+name: "FMD Server"
+description: "The server component for the Find My Device Android app, used to locate and control your phones and other registered devices."
+source_url: "https://fmd-foss.org"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/fmd-foss.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fmd-foss.org>\n- Repository: <https://gitlab.com/fmd-foss/fmd-server>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

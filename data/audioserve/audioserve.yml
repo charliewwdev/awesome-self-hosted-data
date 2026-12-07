@@ -1,0 +1,12 @@
+name: "Audioserve"
+description: "A personal server that serves audio files from folders, such as audiobooks, music and podcasts, and keeps the play position in sync between clients."
+source_url: "https://github.com/izderadicka/audioserve"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "podcasts"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/izderadicka/audioserve>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

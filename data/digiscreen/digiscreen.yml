@@ -1,0 +1,11 @@
+name: "Digiscreen"
+description: "An interactive whiteboard and shared backdrop for teachers, usable with a class in a room or at a distance. Documentation is in French."
+source_url: "https://ladigitale.dev/digiscreen/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/ladigitale.dev.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ladigitale.dev/digiscreen/>\n- Repository: <https://codeberg.org/ladigitale/digiscreen>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

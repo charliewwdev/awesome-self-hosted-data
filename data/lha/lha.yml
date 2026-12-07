@@ -1,0 +1,11 @@
+name: "LHA"
+description: "Home automation application that can be extended with Blockly, HTML or Lua, and ships extensions for ConBee, Philips Hue and Z-Wave JS."
+source_url: "https://github.com/javalikescript/lha"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Lua\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/javalikescript/lha>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

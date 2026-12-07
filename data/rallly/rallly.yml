@@ -1,0 +1,10 @@
+name: "Rallly"
+description: "A scheduling tool where organizers create polls so participants can vote on dates and times for a meeting or event."
+source_url: "https://rallly.co"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/rallly.co.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rallly.co>\n- Repository: <https://github.com/lukevella/rallly>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

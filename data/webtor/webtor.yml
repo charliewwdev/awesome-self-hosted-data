@@ -1,0 +1,10 @@
+name: "Webtor"
+description: "Web-based torrent client that streams audio and video instantly in the browser while the download is still in progress."
+source_url: "https://github.com/webtor-io/self-hosted"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/webtor-io/self-hosted>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

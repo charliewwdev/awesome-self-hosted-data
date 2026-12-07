@@ -1,0 +1,11 @@
+name: "Helium"
+description: "Planner for students that tracks classes and assignments, grades and notes with color coding, reminders and sync between devices."
+source_url: "https://www.heliumedu.com"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/www.heliumedu.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.heliumedu.com>\n- Repository: <https://github.com/inertlabs/platform>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "ArchiveBox"
+description: "A tool that saves HTML and screenshot copies of web pages from bookmarks, browser history, RSS feeds and other sources so they remain readable later."
+source_url: "https://archivebox.io/"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/archivebox.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://archivebox.io/>\n- Repository: <https://github.com/ArchiveBox/ArchiveBox>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

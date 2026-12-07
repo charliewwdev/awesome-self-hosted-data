@@ -1,0 +1,11 @@
+name: "Poste.io"
+description: "A ready-to-run email server bundle that includes spam filtering, a webmail client and an administration panel, with a free tier and paid options."
+source_url: "https://poste.io"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/poste.io.ico"
+markdown: "## Links\n\n- Website: <https://poste.io>\n"
+updated_at: "2026-12-07 18:04"

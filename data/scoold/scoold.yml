@@ -1,0 +1,10 @@
+name: "Scoold"
+description: "Q&A platform styled after a well-known programming question site, shipped as a single JAR, with SAML and LDAP, social sign-in and full-text search."
+source_url: "https://scoold.com"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/scoold.com.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://scoold.com>\n- Repository: <https://github.com/Erudika/scoold>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

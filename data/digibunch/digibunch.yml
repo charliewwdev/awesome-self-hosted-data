@@ -1,0 +1,11 @@
+name: "Digibunch"
+description: "A web tool for collecting links into shareable bunches, used by teachers and colleagues to hand out resource lists to learners or coworkers."
+source_url: "https://ladigitale.dev/digibunch/#/"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/ladigitale.dev.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ladigitale.dev/digibunch/#/>\n- Repository: <https://codeberg.org/ladigitale/digibunch>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

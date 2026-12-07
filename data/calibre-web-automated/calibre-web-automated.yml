@@ -1,0 +1,11 @@
+name: "Calibre Web Automated"
+description: "A fork of Calibre-Web that combines its browser interface with more of the Calibre feature set, for managing and reading an e-book collection."
+source_url: "https://github.com/crocodilestick/Calibre-Web-Automated"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/crocodilestick/Calibre-Web-Automated>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

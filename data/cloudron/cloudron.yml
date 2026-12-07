@@ -1,0 +1,10 @@
+name: "Cloudron"
+description: "A platform for hosting web apps on your own server, with an open-core model that handles installation and updates of the applications."
+source_url: "https://www.cloudron.io/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cloudron.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Links\n\n- Website: <https://www.cloudron.io/>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Meetable"
+description: "A small web app that collects events from different sources into one shared listing, useful for communities that want a single public calendar of upcoming gatherings."
+source_url: "https://events.indieweb.org"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/events.indieweb.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://events.indieweb.org>\n- Repository: <https://github.com/aaronpk/Meetable>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

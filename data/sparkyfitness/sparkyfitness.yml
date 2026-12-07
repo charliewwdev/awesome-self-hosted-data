@@ -1,0 +1,10 @@
+name: "SparkyFitness"
+description: "A fitness tracker that records nutrition, exercise, body measurements and other health data."
+source_url: "https://codewithcj.github.io/SparkyFitness/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/codewithcj.github.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://codewithcj.github.io/SparkyFitness/>\n"
+updated_at: "2026-12-07 18:04"

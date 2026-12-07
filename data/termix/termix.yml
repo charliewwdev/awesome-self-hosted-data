@@ -1,0 +1,10 @@
+name: "Termix"
+description: "Server management web platform needing no client install, with an SSH terminal, file editor and tunnel support, all in the browser."
+source_url: "https://docs.termix.site/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.termix.site.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.termix.site/>\n- Repository: <https://github.com/Termix-SSH/Termix>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

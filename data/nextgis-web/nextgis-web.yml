@@ -1,0 +1,10 @@
+name: "NextGIS Web"
+description: "A web GIS server for managing geospatial data and publishing web maps, built to work with QGIS in collaborative mapping workflows."
+source_url: "https://nextgis.com/nextgis-web/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nextgis.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nextgis.com/nextgis-web/>\n- Repository: <https://github.com/nextgis/nextgisweb>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

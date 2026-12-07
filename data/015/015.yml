@@ -1,0 +1,10 @@
+name: "015"
+description: "A web service for sharing files and text for a limited time. Users upload an item, pass on a link, and the content is removed after its allowed lifetime."
+source_url: "https://send.keven.fyi/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/send.keven.fyi.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://send.keven.fyi/>\n- Repository: <https://github.com/keven1024/015>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

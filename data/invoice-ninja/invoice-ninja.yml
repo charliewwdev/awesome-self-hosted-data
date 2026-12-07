@@ -1,0 +1,11 @@
+name: "Invoice Ninja"
+description: "Invoicing application where freelancers and small businesses bill clients online, track payments and manage quotes and expenses."
+source_url: "https://www.invoiceninja.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "source-available"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.invoiceninja.org.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker, Kubernetes\n\n## Links\n\n- Website: <https://www.invoiceninja.org/>\n- Repository: <https://github.com/invoiceninja/invoiceninja>\n\nLicense: Elastic-2.0.\n"
+updated_at: "2026-12-07 18:04"

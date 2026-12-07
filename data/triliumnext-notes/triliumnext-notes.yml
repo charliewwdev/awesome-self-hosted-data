@@ -1,0 +1,10 @@
+name: "TriliumNext Notes"
+description: "Hierarchical note-taking application for building large personal knowledge bases. It is a community fork of Trilium Notes and runs across platforms."
+source_url: "https://github.com/TriliumNext/Trilium"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/TriliumNext/Trilium>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

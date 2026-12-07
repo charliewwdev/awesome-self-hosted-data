@@ -1,0 +1,11 @@
+name: "LedgerSMB"
+description: "Accounting and ERP package aimed at small to mid-sized firms, with double-entry bookkeeping, budgets, invoices, orders, projects and stock control."
+source_url: "https://ledgersmb.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ledgersmb.org.ico"
+markdown: "## Details\n\n- Language: Perl\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ledgersmb.org/>\n- Repository: <https://github.com/ledgersmb/LedgerSMB>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

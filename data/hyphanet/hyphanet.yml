@@ -1,0 +1,11 @@
+name: "Hyphanet"
+description: "Peer-to-peer network for anonymous file sharing, publishing freesites that are reachable only inside the network, and chatting on forums."
+source_url: "https://hyphanet.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/hyphanet.org.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hyphanet.org/>\n- Repository: <https://github.com/hyphanet/fred>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

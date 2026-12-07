@@ -1,0 +1,11 @@
+name: "mlmmj"
+description: "A mailing list manager that runs alongside a mail server, for administrators who need subscriber lists and list discussions with a small footprint."
+source_url: "https://mlmmj.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/mlmmj.org.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mlmmj.org/>\n- Repository: <https://codeberg.org/mlmmj/mlmmj>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

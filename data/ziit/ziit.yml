@@ -1,0 +1,10 @@
+name: "Ziit"
+description: "Tool for tracking time spent coding, offered as an alternative to WakaTime and covering a range of coding statistics."
+source_url: "https://ziit.app"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ziit.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ziit.app>\n- Repository: <https://github.com/0PandaDEV/ziit>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

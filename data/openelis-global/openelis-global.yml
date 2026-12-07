@@ -1,0 +1,10 @@
+name: "OpenELIS Global"
+description: "Information system for laboratories doing patient testing, public health, environmental or vector surveillance work. It speaks FHIR, links to lab analyzers, handles quality control and reports at country level."
+source_url: "https://openelis-global.org"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/openelis-global.org.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openelis-global.org>\n- Repository: <https://github.com/DIGI-UW/OpenELIS-Global-2>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

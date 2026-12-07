@@ -1,0 +1,10 @@
+name: "CxReports"
+description: "A reporting tool that generates PDF documents from templates built in a WYSIWYG editor, with an API and automatic email delivery."
+source_url: "https://www.cx-reports.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cx-reports.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://www.cx-reports.com>\n"
+updated_at: "2026-12-07 18:04"

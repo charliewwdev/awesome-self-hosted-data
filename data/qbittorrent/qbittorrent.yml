@@ -1,0 +1,10 @@
+name: "qBittorrent"
+description: "A cross-platform BitTorrent client whose Web UI gives full remote access to manage torrents from a browser."
+source_url: "https://www.qbittorrent.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qbittorrent.org.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.qbittorrent.org/>\n- Repository: <https://github.com/qbittorrent/qBittorrent>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

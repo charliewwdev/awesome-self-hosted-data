@@ -1,0 +1,10 @@
+name: "HomeButler"
+description: "Installs a chosen set of apps with Docker Compose, maps running containers and their ports, tests that backups can be restored, and shows what changed between runs in the terminal, as JSON, on the web or over MCP."
+source_url: "https://homebutler.dev"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/homebutler.dev.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://homebutler.dev>\n- Repository: <https://github.com/Higangssh/homebutler>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

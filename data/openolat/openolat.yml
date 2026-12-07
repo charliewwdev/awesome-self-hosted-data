@@ -1,0 +1,11 @@
+name: "OpenOLAT"
+description: "A learning management system for teaching, assessment, communication and education, used by schools and universities."
+source_url: "https://www.openolat.com/?lang=en"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openolat.com.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openolat.com/?lang=en>\n- Repository: <https://github.com/OpenOLAT/OpenOLAT>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

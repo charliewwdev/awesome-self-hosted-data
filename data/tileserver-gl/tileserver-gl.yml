@@ -1,0 +1,10 @@
+name: "TileServer GL"
+description: "Serves vector and raster map tiles styled with GL styles, rendered server side, for web and mobile map libraries and GIS tools via standard tile protocols."
+source_url: "https://tileserver.readthedocs.io/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tileserver.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tileserver.readthedocs.io/>\n- Repository: <https://github.com/maptiler/tileserver-gl>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 18:04"

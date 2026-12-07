@@ -1,0 +1,12 @@
+name: "Relaticle"
+description: "A customer relationship management tool with kanban boards, custom fields, a REST API, an MCP server and an AI assistant whose changes need human approval."
+source_url: "https://relaticle.com"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "kanban"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/relaticle.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://relaticle.com>\n- Repository: <https://github.com/relaticle/relaticle>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

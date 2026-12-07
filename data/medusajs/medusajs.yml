@@ -1,0 +1,10 @@
+name: "MedusaJs"
+description: "Headless commerce engine for developers to build custom online shopping experiences on top of an API-first backend."
+source_url: "https://medusajs.com/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/medusajs.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://medusajs.com/>\n- Repository: <https://github.com/medusajs/medusa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

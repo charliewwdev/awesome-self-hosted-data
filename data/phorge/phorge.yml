@@ -1,0 +1,10 @@
+name: "Phorge"
+description: "A community-driven platform for collaborating on software projects, with tools for code review, task tracking and organizing development work."
+source_url: "https://we.phorge.it/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/we.phorge.it.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://we.phorge.it/>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

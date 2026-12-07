@@ -1,0 +1,10 @@
+name: "Eclipse Che"
+description: "A workspace server and cloud IDE that gives developers a development environment running in containers and accessed through the browser."
+source_url: "https://eclipse.dev/che/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/eclipse.dev.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://eclipse.dev/che/>\n- Repository: <https://github.com/eclipse-che/che>\n\nLicense: EPL-1.0.\n"
+updated_at: "2026-12-07 18:04"

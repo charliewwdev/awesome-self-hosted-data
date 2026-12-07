@@ -1,0 +1,10 @@
+name: "Modoboa"
+description: "A mail hosting and management platform with a web interface for administrators to manage domains and mailboxes, and for users to read their email."
+source_url: "https://modoboa.org/en/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/modoboa.org.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://modoboa.org/en/>\n- Repository: <https://github.com/modoboa/modoboa>\n\nLicense: ISC.\n"
+updated_at: "2026-12-07 18:04"

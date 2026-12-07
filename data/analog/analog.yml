@@ -1,0 +1,10 @@
+name: "ANALOG"
+description: "A minimal analytics tool for tracking events, keeping the data over a window of roughly 10 to 30 days for site owners who want brief statistics."
+source_url: "https://github.com/orangecoloured/analog"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/orangecoloured/analog>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

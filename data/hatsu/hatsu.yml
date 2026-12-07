@@ -1,0 +1,11 @@
+name: "Hatsu"
+description: "Service that lets a static website take part in the Fediverse by acting on the site's behalf over ActivityPub, so its posts can be followed from other servers."
+source_url: "https://hatsu.cli.rs/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/hatsu.cli.rs.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hatsu.cli.rs/>\n- Repository: <https://github.com/importantimport/hatsu>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

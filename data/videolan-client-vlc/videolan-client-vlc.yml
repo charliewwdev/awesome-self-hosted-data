@@ -1,0 +1,10 @@
+name: "VideoLAN Client (VLC)"
+description: "Media player for many operating systems that can also stream. Plays common audio and video files, discs such as DVDs, audio CDs and VCDs, and network streams."
+source_url: "https://www.videolan.org/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.videolan.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.videolan.org/>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

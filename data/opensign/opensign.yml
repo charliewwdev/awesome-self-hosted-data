@@ -1,0 +1,10 @@
+name: "OpenSign"
+description: "A document signing application that lets people send documents for electronic signature and collect signed copies."
+source_url: "https://www.opensignlabs.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.opensignlabs.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.opensignlabs.com>\n- Repository: <https://github.com/OpenSignLabs/OpenSign>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Friendica"
+description: "A social communication server that connects to other federated networks, letting users post and follow people across servers."
+source_url: "https://friendi.ca/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/friendi.ca.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://friendi.ca/>\n- Repository: <https://github.com/friendica/friendica>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

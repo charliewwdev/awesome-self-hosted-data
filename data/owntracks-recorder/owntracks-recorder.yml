@@ -1,0 +1,10 @@
+name: "OwnTracks Recorder"
+description: "A server component that stores and serves the location data published by OwnTracks tracking apps, for people who keep their own location history."
+source_url: "https://github.com/owntracks/recorder"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/owntracks/recorder>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

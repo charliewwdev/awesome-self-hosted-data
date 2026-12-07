@@ -1,0 +1,10 @@
+name: "CloudBeaver"
+description: "Browser-based edition of DBeaver for administering databases like PostgreSQL, MySQL and SQLite through a hosted web interface."
+source_url: "https://dbeaver.com/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/dbeaver.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dbeaver.com/>\n- Repository: <https://github.com/dbeaver/cloudbeaver>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

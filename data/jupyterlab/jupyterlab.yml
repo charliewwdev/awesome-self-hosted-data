@@ -1,0 +1,10 @@
+name: "JupyterLab"
+description: "Browser-based environment for interactive computing where notebooks, code, text and data are combined in reproducible documents, used by data scientists."
+source_url: "https://jupyterlab.readthedocs.io/en/stable/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jupyterlab.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jupyterlab.readthedocs.io/en/stable/>\n- Repository: <https://github.com/jupyterlab/jupyterlab>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

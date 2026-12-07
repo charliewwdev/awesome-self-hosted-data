@@ -1,0 +1,11 @@
+name: "OTS"
+description: "A one-time secret sharing service that encrypts content in the browser with 256-bit AES, so the server never sees the plain text."
+source_url: "https://ots.fyi/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/ots.fyi.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ots.fyi/>\n- Repository: <https://github.com/Luzifer/ots>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

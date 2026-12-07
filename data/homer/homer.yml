@@ -1,0 +1,10 @@
+name: "Homer"
+description: "Static homepage for listing the services on your server, configured with a YAML file and able to check whether each service is reachable."
+source_url: "https://github.com/homer-dashboard/homer"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/homer-dashboard/homer>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

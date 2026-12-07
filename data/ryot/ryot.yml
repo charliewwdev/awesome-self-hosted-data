@@ -1,0 +1,10 @@
+name: "ryot"
+description: "A tracker for personal activities such as media consumption and fitness, kept in one self-hosted place."
+source_url: "https://github.com/ignisda/ryot"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ignisda/ryot>\n- Repository: <https://github.com/IgnisDa/ryot>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,12 @@
+name: "Mail-in-a-Box"
+description: "Script that turns an Ubuntu server into a working mail server in a single command, including mail hosting, webmail and DNS setup."
+source_url: "https://mailinabox.email/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+  - "dns"
+icon_url: "https://icons.duckduckgo.com/ip3/mailinabox.email.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mailinabox.email/>\n- Repository: <https://github.com/mail-in-a-box/mailinabox>\n\nLicense: CC0-1.0.\n"
+updated_at: "2026-12-07 18:04"

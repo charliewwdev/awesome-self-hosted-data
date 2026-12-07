@@ -1,0 +1,10 @@
+name: "Nimbus"
+description: "A homelab dashboard with a drag-and-drop visual editor, letting users arrange links and widgets for their self-hosted services with little configuration."
+source_url: "https://nimbus.turboot.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nimbus.turboot.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nimbus.turboot.com/>\n- Repository: <https://github.com/Turbootzz/Nimbus>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Daily Stars Explorer"
+description: "A tool that shows daily star counts for GitHub repositories, so maintainers can see how interest in a project grows over time."
+source_url: "https://emanuelef.github.io/daily-stars-explorer"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/emanuelef.github.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://emanuelef.github.io/daily-stars-explorer>\n- Repository: <https://github.com/emanuelef/daily-stars-explorer>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

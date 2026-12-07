@@ -1,0 +1,10 @@
+name: "bloglite"
+description: "A micro-blogging tool with built-in syntax highlighting and mobile publishing, for short posts on a personally hosted site."
+source_url: "https://github.com/rikhuijzer/bloglite"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/rikhuijzer/bloglite>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

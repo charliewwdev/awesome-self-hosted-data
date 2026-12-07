@@ -1,0 +1,10 @@
+name: "42links"
+description: "A bookmark server that lets several user accounts each keep and manage their own saved links, for households or small groups that host it themselves."
+source_url: "https://42links.tuxproject.de"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/42links.tuxproject.de.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://42links.tuxproject.de>\n\nLicense: BSD-3-Clause-No-Military-License.\n"
+updated_at: "2026-12-07 18:04"

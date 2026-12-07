@@ -1,0 +1,10 @@
+name: "Huginn"
+description: "System for building agents that watch the web and other sources, then take automated actions for you, such as sending alerts or digests."
+source_url: "https://github.com/huginn/huginn"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/huginn/huginn>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

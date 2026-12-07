@@ -1,0 +1,10 @@
+name: "Lura"
+description: "API gateway written for high throughput that sits in front of backend services to route and combine their responses."
+source_url: "https://luraproject.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/luraproject.org.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://luraproject.org/>\n- Repository: <https://github.com/luraproject/lura>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

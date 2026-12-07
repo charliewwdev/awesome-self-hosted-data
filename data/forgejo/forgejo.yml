@@ -1,0 +1,11 @@
+name: "Forgejo"
+description: "Software forge for hosting Git repositories with emphasis on scalability, federation and privacy; began as a fork of Gitea."
+source_url: "https://forgejo.org"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/forgejo.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://forgejo.org>\n- Repository: <https://codeberg.org/forgejo/forgejo/>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

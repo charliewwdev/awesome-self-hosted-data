@@ -1,0 +1,10 @@
+name: "LittleLink"
+description: "Links-in-bio page template with more than 100 branded buttons, for gathering a person's profiles on one static page."
+source_url: "https://littlelink.io/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/littlelink.io.ico"
+markdown: "## Details\n\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://littlelink.io/>\n- Repository: <https://github.com/sethcottle/littlelink>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

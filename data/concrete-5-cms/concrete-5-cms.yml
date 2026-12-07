@@ -1,0 +1,10 @@
+name: "Concrete 5 CMS"
+description: "A content management system now called Concrete CMS, where editors change content directly on the page, with fine-grained permissions, approval workflows and version history."
+source_url: "https://www.concretecms.com"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.concretecms.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.concretecms.com>\n- Repository: <https://github.com/concretecms/concretecms>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

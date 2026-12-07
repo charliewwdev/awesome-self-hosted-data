@@ -1,0 +1,10 @@
+name: "Gotenberg"
+description: "An API that converts documents such as HTML, Markdown, Word and Excel into PDF using Chromium and LibreOffice, among other tools, for developers."
+source_url: "https://gotenberg.dev"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gotenberg.dev.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gotenberg.dev>\n- Repository: <https://github.com/gotenberg/gotenberg>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

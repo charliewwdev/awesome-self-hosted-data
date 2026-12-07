@@ -1,0 +1,10 @@
+name: "MODX"
+description: "A content management and publishing system written in PHP. Its current major version is called Revolution, and web teams use it to build and edit sites."
+source_url: "https://modx.com/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/modx.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://modx.com/>\n- Repository: <https://github.com/modxcms/revolution>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

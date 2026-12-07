@@ -1,0 +1,10 @@
+name: "Bottle Rocket"
+description: "A document scanning and management application that works with Rocketbook and Scribzee page formats."
+source_url: "https://bottle-rocket.app/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bottle-rocket.app.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bottle-rocket.app/>\n- Repository: <https://github.com/gman-au/bottle-rocket-server>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

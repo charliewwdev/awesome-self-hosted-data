@@ -1,0 +1,10 @@
+name: "Lingarr"
+description: "Service that translates subtitles for the movies and shows in Radarr and Sonarr libraries, backed by LibreTranslate, on-device AI models or commercial translation APIs."
+source_url: "https://lingarr.com"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/lingarr.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lingarr.com>\n- Repository: <https://github.com/lingarr-translate/lingarr>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "BugPin"
+description: "Tool for reporting bugs visually and managing tickets for web apps, where testers mark issues directly on the page being tested."
+source_url: "https://bugpin.io"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bugpin.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bugpin.io>\n- Repository: <https://github.com/aranticlabs/bugpin>\n\nLicense: AGPL-3.0, MIT.\n"
+updated_at: "2026-12-07 18:04"

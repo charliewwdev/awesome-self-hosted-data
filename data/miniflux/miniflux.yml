@@ -1,0 +1,10 @@
+name: "Miniflux"
+description: "A minimalist feed reader that follows RSS and Atom sources and presents unread articles in a plain web interface, for people who read news on their own server."
+source_url: "https://miniflux.app/"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/miniflux.app.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://miniflux.app/>\n- Repository: <https://github.com/miniflux/v2>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Collective Access - Providence"
+description: "Configurable web application for cataloging, describing and exploring digital and physical collections, handling diverse metadata schemes, data kinds and media."
+source_url: "https://collectiveaccess.org/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/collectiveaccess.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://collectiveaccess.org/>\n- Repository: <https://github.com/collectiveaccess/providence>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

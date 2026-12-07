@@ -1,0 +1,11 @@
+name: "Chatwoot"
+description: "A customer communication platform that gathers conversations from several channels into one inbox for support teams, as an alternative to hosted helpdesks."
+source_url: "https://www.chatwoot.com"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "help-desk"
+icon_url: "https://icons.duckduckgo.com/ip3/www.chatwoot.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n- Deployment: Docker, Kubernetes\n\n## Links\n\n- Website: <https://www.chatwoot.com>\n"
+updated_at: "2026-12-07 18:04"

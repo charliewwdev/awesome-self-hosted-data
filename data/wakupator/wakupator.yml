@@ -1,0 +1,10 @@
+name: "Wakupator"
+description: "Wake on LAN manager that decides when to wake machines based on network traffic directed at them."
+source_url: "https://github.com/Gibus21250/Wakupator"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Gibus21250/Wakupator>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

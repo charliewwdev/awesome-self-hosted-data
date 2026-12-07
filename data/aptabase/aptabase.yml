@@ -1,0 +1,10 @@
+name: "Aptabase"
+description: "A privacy-focused analytics service for mobile and desktop applications that collects basic usage events without tracking individual people."
+source_url: "https://aptabase.com/"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/aptabase.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://aptabase.com/>\n- Repository: <https://github.com/aptabase/aptabase>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

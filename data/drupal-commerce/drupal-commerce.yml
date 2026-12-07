@@ -1,0 +1,10 @@
+name: "Drupal Commerce"
+description: "An e-commerce module for the Drupal CMS that adds a store, with a wide range of add-on modules for payments, shipping and other shop features."
+source_url: "https://drupalcommerce.org"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/drupalcommerce.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://drupalcommerce.org>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

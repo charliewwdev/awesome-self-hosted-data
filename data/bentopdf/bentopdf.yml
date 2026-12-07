@@ -1,0 +1,10 @@
+name: "BentoPDF"
+description: "Browser-based PDF toolkit that processes files on the user's device, so documents are edited, merged and otherwise handled without being sent to a server."
+source_url: "https://bentopdf.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bentopdf.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bentopdf.com>\n- Repository: <https://github.com/alam00000/bentopdf>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

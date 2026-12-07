@@ -1,0 +1,12 @@
+name: "Bindery"
+description: "Converter that watches a folder and processes e-books and comics, turning EPUB files into Kobo KEPUB and handling comic archives and PDF. Supports device profiles, volume bundling and a web interface."
+source_url: "https://github.com/jarynclouatre/bindery"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jarynclouatre/bindery>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,12 @@
+name: "koel"
+description: "Personal streaming server for music, playing a user's own audio collection through a web interface."
+source_url: "https://koel.dev/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/koel.dev.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://koel.dev/>\n- Repository: <https://github.com/koel/koel>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

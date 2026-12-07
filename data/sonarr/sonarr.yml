@@ -1,0 +1,10 @@
+name: "Sonarr"
+description: "A TV series manager that downloads episodes through Usenet and BitTorrent, then sorts and renames them and upgrades files when a better quality appears."
+source_url: "https://sonarr.tv/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sonarr.tv.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sonarr.tv/>\n- Repository: <https://github.com/Sonarr/Sonarr>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

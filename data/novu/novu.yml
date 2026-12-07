@@ -1,0 +1,11 @@
+name: "Novu"
+description: "A notification infrastructure for developers, which handles sending messages across channels such as email, SMS and push from one API."
+source_url: "https://novu.co/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "notifications"
+icon_url: "https://icons.duckduckgo.com/ip3/novu.co.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://novu.co/>\n- Repository: <https://github.com/novuhq/novu>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

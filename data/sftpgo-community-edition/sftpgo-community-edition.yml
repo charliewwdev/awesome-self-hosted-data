@@ -1,0 +1,10 @@
+name: "sftpgo Community Edition"
+description: "SFTP server with extensive configuration options, which can also serve FTP over TLS and WebDAV on request."
+source_url: "https://github.com/drakkan/sftpgo"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Debian package, Docker\n\n## Links\n\n- Website: <https://github.com/drakkan/sftpgo>\n"
+updated_at: "2026-12-07 18:04"

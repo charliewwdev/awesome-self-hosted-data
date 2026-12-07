@@ -1,0 +1,10 @@
+name: "Digiwall"
+description: "A web app for building shared multimedia walls where participants post content, for group work in person or online. Documentation is in French."
+source_url: "https://digiwall.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/digiwall.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://digiwall.app/>\n- Repository: <https://codeberg.org/ladigitale/digiwall>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

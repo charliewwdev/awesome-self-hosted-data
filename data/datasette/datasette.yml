@@ -1,0 +1,10 @@
+name: "Datasette"
+description: "Turns datasets of almost any shape into an interactive website and a JSON API, so people can browse, query and publish them. Plugins extend what it can import and display."
+source_url: "https://datasette.io/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/datasette.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://datasette.io/>\n- Repository: <https://github.com/simonw/datasette>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

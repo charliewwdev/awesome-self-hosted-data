@@ -1,0 +1,10 @@
+name: "nefarious"
+description: "A tool that automates the downloading of movies and TV shows, letting users request titles and have them fetched without manual searching."
+source_url: "https://lardbit.github.io/nefarious/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/lardbit.github.io.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lardbit.github.io/nefarious/>\n- Repository: <https://github.com/lardbit/nefarious>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

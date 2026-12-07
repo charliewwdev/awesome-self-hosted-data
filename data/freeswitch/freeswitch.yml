@@ -1,0 +1,11 @@
+name: "FreeSWITCH"
+description: "A cross-platform telephony platform that scales from small setups to large ones, used for voice, video and messaging services."
+source_url: "https://signalwire.com/developers/freeswitch"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "voip"
+icon_url: "https://icons.duckduckgo.com/ip3/signalwire.com.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://signalwire.com/developers/freeswitch>\n- Repository: <https://github.com/signalwire/freeswitch>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

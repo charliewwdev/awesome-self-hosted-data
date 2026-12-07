@@ -1,0 +1,10 @@
+name: "Evergreen"
+description: "Library software for finding materials, cataloging them and lending them out, built to scale across consortia."
+source_url: "https://evergreen-ils.org"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/evergreen-ils.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://evergreen-ils.org>\n- Repository: <https://github.com/evergreen-library-system/Evergreen>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

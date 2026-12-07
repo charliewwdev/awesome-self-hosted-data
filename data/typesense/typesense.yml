@@ -1,0 +1,11 @@
+name: "Typesense"
+description: "Search engine that tolerates typos, built for developers adding search to their applications. It is designed to be quick to set up and use."
+source_url: "https://typesense.org"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/typesense.org.ico"
+markdown: "## Details\n\n- Language: C++\n- Deployment: Docker, Kubernetes, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typesense.org>\n- Repository: <https://github.com/typesense/typesense>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

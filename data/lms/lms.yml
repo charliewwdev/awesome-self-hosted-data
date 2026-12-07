@@ -1,0 +1,11 @@
+name: "LMS"
+description: "Music server that lets you listen to your own audio library through a web interface."
+source_url: "https://github.com/epoupon/lms"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: C++\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/epoupon/lms>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

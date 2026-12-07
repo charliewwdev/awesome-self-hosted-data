@@ -1,0 +1,11 @@
+name: "Mailu"
+description: "Complete mail server distributed as Docker images, for hosting email on your own domain."
+source_url: "https://mailu.io/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/mailu.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mailu.io/>\n- Repository: <https://github.com/Mailu/Mailu>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

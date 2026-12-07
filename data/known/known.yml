@@ -1,0 +1,10 @@
+name: "Known"
+description: "Social publishing platform where people post and share content together, supporting collaborative sites and personal publishing."
+source_url: "https://withknown.com/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/withknown.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://withknown.com/>\n- Repository: <https://github.com/idno/idno>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

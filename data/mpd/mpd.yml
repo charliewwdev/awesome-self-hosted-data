@@ -1,0 +1,11 @@
+name: "mpd"
+description: "A music player daemon that runs in the background to play and stream audio and manage playlists, controlled by any of the many client programs written for it."
+source_url: "https://www.musicpd.org/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/www.musicpd.org.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.musicpd.org/>\n- Repository: <https://github.com/MusicPlayerDaemon/MPD>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

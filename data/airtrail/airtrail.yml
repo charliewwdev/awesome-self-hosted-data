@@ -1,0 +1,11 @@
+name: "AirTrail"
+description: "A personal flight log that lets you record the flights you have taken and review your travel history, intended for aviation enthusiasts and frequent travelers."
+source_url: "https://airtrail.johan.ohly.dk"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "travel"
+icon_url: "https://icons.duckduckgo.com/ip3/airtrail.johan.ohly.dk.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://airtrail.johan.ohly.dk>\n- Repository: <https://github.com/johanohly/AirTrail>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

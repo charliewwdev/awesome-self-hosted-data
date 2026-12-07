@@ -1,0 +1,11 @@
+name: "Grimmory"
+description: "Self-hosted library for e-books, comics and audiobooks featuring an integrated reader, metadata fetching, several user accounts, OPDS, and sync with Kobo and KOReader."
+source_url: "https://grimmory.org/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/grimmory.org.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://grimmory.org/>\n- Repository: <https://github.com/grimmory-tools/grimmory>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

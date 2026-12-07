@@ -1,0 +1,10 @@
+name: "Alfresco Community Edition"
+description: "An enterprise content management system for storing, organizing and sharing documents of many kinds, with features that support collaboration between users."
+source_url: "https://www.alfresco.com/products/community/download"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alfresco.com.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.alfresco.com/products/community/download>\n- Repository: <https://github.com/Alfresco/alfresco-community-repo>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

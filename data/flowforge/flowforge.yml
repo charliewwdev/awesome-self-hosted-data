@@ -1,0 +1,10 @@
+name: "FlowForge"
+description: "A platform for deploying and managing Node-RED applications across teams, now branded FlowFuse. Its site stresses industrial and manufacturing use of the software."
+source_url: "https://flowfuse.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/flowfuse.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flowfuse.com/>\n- Repository: <https://github.com/FlowFuse/flowfuse>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

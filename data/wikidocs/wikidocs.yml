@@ -1,0 +1,11 @@
+name: "WikiDocs"
+description: "Wiki engine that stores Markdown pages as flat files, so it runs without a database."
+source_url: "https://www.wikidocs.app/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wikidocs.app.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.wikidocs.app/>\n- Repository: <https://github.com/Zavy86/WikiDocs>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,12 @@
+name: "Icecast 2"
+description: "Streaming media server for audio and video, used to run internet radio stations, private jukeboxes and other broadcast setups."
+source_url: "https://icecast.org"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/icecast.org.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://icecast.org>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

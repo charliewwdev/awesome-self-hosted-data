@@ -1,0 +1,11 @@
+name: "Budibase"
+description: "A platform for building internal tools, admin panels, dashboards and CRUD apps, and for automating workflows around them."
+source_url: "https://www.budibase.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/www.budibase.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Links\n\n- Website: <https://www.budibase.com>\n"
+updated_at: "2026-12-07 18:04"

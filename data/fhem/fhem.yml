@@ -1,0 +1,11 @@
+name: "FHEM"
+description: "A home automation server that switches lamps and heating, logs values such as temperature and power use, and can be controlled by web, phone, telnet or TCP/IP."
+source_url: "https://fhem.de/fhem.html"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/fhem.de.ico"
+markdown: "## Details\n\n- Language: Perl\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fhem.de/fhem.html>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

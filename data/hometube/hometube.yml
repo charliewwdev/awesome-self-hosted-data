@@ -1,0 +1,10 @@
+name: "HomeTube"
+description: "Web interface for downloading videos and playlists from over 1700 sites into a Jellyfin or Plex library, with quality choice, subtitles, clip cutting and SponsorBlock removal."
+source_url: "https://github.com/EgalitarianMonkey/hometube"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/EgalitarianMonkey/hometube>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

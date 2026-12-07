@@ -1,0 +1,10 @@
+name: "Roundup Issue Tracker"
+description: "An issue tracking system that can be used through the command line, the web, REST, XML-RPC and email, with a schema that adapts to different needs."
+source_url: "https://www.roundup-tracker.org/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.roundup-tracker.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.roundup-tracker.org/>\n\nLicense: MIT, ZPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

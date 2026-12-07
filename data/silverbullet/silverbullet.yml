@@ -1,0 +1,10 @@
+name: "SilverBullet"
+description: "A note-taking application aimed at technically inclined users who like to customize and script their notes."
+source_url: "https://silverbullet.md/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/silverbullet.md.ico"
+markdown: "## Details\n\n- Language: Deno\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://silverbullet.md/>\n- Repository: <https://github.com/silverbulletmd/silverbullet>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

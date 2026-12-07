@@ -1,0 +1,11 @@
+name: "Virtual TimeClock"
+description: "Commercial time tracking software for recording employee hours and attendance, used by small and mid-sized businesses."
+source_url: "https://www.redcort.com/timeclock"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "time-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.redcort.com.ico"
+markdown: "## Links\n\n- Website: <https://www.redcort.com/timeclock>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Atsumeru"
+description: "Self-hosted server for manga, comics and light novels, with apps for Android and for desktop systems (Windows, Linux, macOS)."
+source_url: "https://atsumeru.xyz"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/atsumeru.xyz.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://atsumeru.xyz>\n- Repository: <https://github.com/Atsumeru-xyz/Atsumeru>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

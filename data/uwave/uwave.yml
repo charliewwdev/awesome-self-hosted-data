@@ -1,0 +1,10 @@
+name: "üWave"
+description: "Collaborative listening platform where users take turns playing media such as songs, talks or gameplay videos from sources like YouTube and SoundCloud."
+source_url: "https://u-wave.net/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/u-wave.net.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://u-wave.net/>\n- Repository: <https://github.com/u-wave>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

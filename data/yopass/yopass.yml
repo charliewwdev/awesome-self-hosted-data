@@ -1,0 +1,10 @@
+name: "Yopass"
+description: "Service for sharing secrets, passwords and files securely, so that sensitive data is not left sitting in chat or email."
+source_url: "https://github.com/jhaals/yopass"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jhaals/yopass>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

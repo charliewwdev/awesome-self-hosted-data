@@ -1,0 +1,11 @@
+name: "Gibbon"
+description: "A school management platform for teachers, students, parents and school leaders, with flexible features for running school administration."
+source_url: "https://gibbonedu.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/gibbonedu.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gibbonedu.org/>\n- Repository: <https://github.com/GibbonEdu/core>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

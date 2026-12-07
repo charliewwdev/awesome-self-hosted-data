@@ -1,0 +1,10 @@
+name: "ZOT OCI Registry"
+description: "Container image registry that follows the OCI standard natively and is vendor neutral, meant for production use."
+source_url: "https://zotregistry.dev"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/zotregistry.dev.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zotregistry.dev>\n- Repository: <https://github.com/project-zot/zot>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

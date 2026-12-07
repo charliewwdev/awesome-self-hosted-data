@@ -1,0 +1,12 @@
+name: "PrivateBin"
+description: "A pastebin and discussion board where content is encrypted in the browser, so the server holding the data cannot read what is stored."
+source_url: "https://privatebin.info/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "pastebin"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/privatebin.info.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://privatebin.info/>\n- Repository: <https://github.com/PrivateBin/PrivateBin>\n\nLicense: Zlib.\n"
+updated_at: "2026-12-07 18:04"

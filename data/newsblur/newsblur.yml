@@ -1,0 +1,10 @@
+name: "NewsBlur"
+description: "A personal news reader that follows feeds and adds social features, such as sharing stories and discussing them with other readers."
+source_url: "https://www.newsblur.com/"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.newsblur.com.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.newsblur.com/>\n- Repository: <https://github.com/samuelclay/NewsBlur>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

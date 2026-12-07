@@ -1,0 +1,10 @@
+name: "Deluge"
+description: "A cross-platform BitTorrent client that can run as a daemon with desktop, web and console front ends, used for downloading torrents on servers and desktops."
+source_url: "https://deluge-torrent.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/deluge-torrent.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://deluge-torrent.org/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

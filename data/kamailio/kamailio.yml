@@ -1,0 +1,11 @@
+name: "Kamailio"
+description: "Modular SIP server that can act as a registrar, proxy or router for voice over IP and real-time communication systems."
+source_url: "https://www.kamailio.org/w/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "voip"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kamailio.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kamailio.org/w/>\n- Repository: <https://github.com/kamailio/kamailio>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Graphweaver"
+description: "A tool that combines several data sources into one GraphQL API, intended for developers who build on top of that data."
+source_url: "https://graphweaver.com/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/graphweaver.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://graphweaver.com/>\n- Repository: <https://github.com/exogee-technology/graphweaver>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

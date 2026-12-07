@@ -1,0 +1,12 @@
+name: "Ente"
+description: "An end-to-end encrypted photo storage and sharing platform, where only the owner and chosen recipients can view the stored pictures."
+source_url: "https://ente.com/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/ente.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ente.com/>\n- Repository: <https://github.com/ente/ente>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

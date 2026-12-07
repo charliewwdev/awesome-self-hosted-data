@@ -1,0 +1,10 @@
+name: "MapTiler Server"
+description: "Commercial map server for hosting OpenStreetMap vector tiles, satellite imagery, your own geodata and data from a PostGIS database."
+source_url: "https://www.maptiler.com/server/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.maptiler.com.ico"
+markdown: "## Links\n\n- Website: <https://www.maptiler.com/server/>\n"
+updated_at: "2026-12-07 18:04"

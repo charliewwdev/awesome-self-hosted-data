@@ -1,0 +1,11 @@
+name: "Haraka"
+description: "SMTP server written for Node.js with a plugin architecture and an event-driven design, used by administrators who want to customize how mail is accepted and filtered."
+source_url: "https://haraka.github.io/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/haraka.github.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://haraka.github.io/>\n- Repository: <https://github.com/haraka/Haraka>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

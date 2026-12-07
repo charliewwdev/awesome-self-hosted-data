@@ -1,0 +1,11 @@
+name: "Omeka"
+description: "A publishing platform for building online collections and exhibits that follows Dublin Core standards, designed for scholars, museums, libraries and archives."
+source_url: "https://omeka.org"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/omeka.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://omeka.org>\n- Repository: <https://github.com/omeka/Omeka>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

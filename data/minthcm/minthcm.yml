@@ -1,0 +1,10 @@
+name: "MintHCM"
+description: "A human capital management system built on the SugarCRM and SuiteCRM community code bases, for HR departments handling employee records and related workflows."
+source_url: "https://minthcm.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/minthcm.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://minthcm.org/>\n- Repository: <https://github.com/minthcm/minthcm>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

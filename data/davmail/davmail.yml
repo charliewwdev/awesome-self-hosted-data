@@ -1,0 +1,10 @@
+name: "DavMail"
+description: "A gateway that exposes an Exchange server through POP, IMAP, SMTP, CalDAV, CardDAV and LDAP, so standard mail and calendar clients can connect, including through Outlook Web Access."
+source_url: "https://davmail.sourceforge.net/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/davmail.sourceforge.net.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://davmail.sourceforge.net/>\n- Repository: <https://github.com/mguessan/davmail>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

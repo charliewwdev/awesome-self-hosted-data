@@ -1,0 +1,10 @@
+name: "Mybucks.online"
+description: "A browser-based crypto wallet that needs no seed phrase and is meant for gifting: someone creates a disposable wallet, funds it and shares a link to it."
+source_url: "https://mybucks.online"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/mybucks.online.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mybucks.online>\n- Repository: <https://github.com/mybucks-online/app>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

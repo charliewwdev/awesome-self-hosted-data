@@ -1,0 +1,10 @@
+name: "Mailman"
+description: "Software for running electronic mailing lists, discussion groups and email newsletters, with web-based list management."
+source_url: "https://www.list.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.list.org.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.list.org/>\n- Repository: <https://gitlab.com/mailman/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

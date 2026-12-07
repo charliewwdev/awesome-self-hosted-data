@@ -1,0 +1,11 @@
+name: "Iceshrimp.NET"
+description: "Federated microblogging server written for .NET that exchanges posts with other servers using the ActivityPub protocol."
+source_url: "https://iceshrimp.dev/iceshrimp/iceshrimp.net"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/iceshrimp.dev.ico"
+markdown: "## Details\n\n- Language: .NET\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://iceshrimp.dev/iceshrimp/iceshrimp.net>\n\nLicense: EUPL-1.2.\n"
+updated_at: "2026-12-07 18:04"

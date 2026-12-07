@@ -1,0 +1,10 @@
+name: "Healthchecks"
+description: "Monitoring service that receives pings from scheduled jobs and sends an alert whenever an expected ping fails to arrive on time."
+source_url: "https://healthchecks.io/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/healthchecks.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://healthchecks.io/>\n- Repository: <https://github.com/healthchecks/healthchecks>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

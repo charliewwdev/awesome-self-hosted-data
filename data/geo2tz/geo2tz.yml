@@ -1,0 +1,10 @@
+name: "Geo2tz"
+description: "A small service that returns the timezone for a given pair of latitude and longitude coordinates."
+source_url: "https://github.com/noandrea/geo2tz"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/noandrea/geo2tz>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

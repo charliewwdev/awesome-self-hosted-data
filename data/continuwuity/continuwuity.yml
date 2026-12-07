@@ -1,0 +1,10 @@
+name: "Continuwuity"
+description: "A community-run Matrix homeserver that carries on the conduwuit project, with attention to user experience and new features. It is a fork of Conduit."
+source_url: "https://continuwuity.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/continuwuity.org.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker, Kubernetes, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://continuwuity.org/>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

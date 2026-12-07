@@ -1,0 +1,10 @@
+name: "Digipad"
+description: "A collaborative online notepad where several people add notes, images and links to shared boards, mainly used in education. Documentation is in French."
+source_url: "https://digipad.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/digipad.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://digipad.app/>\n- Repository: <https://codeberg.org/ladigitale/digipad>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "ToolJet"
+description: "Low-code framework for building and deploying internal tools. Teams assemble apps from components and data sources with little custom engineering."
+source_url: "https://tooljet.com/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/tooljet.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tooljet.com/>\n- Repository: <https://github.com/ToolJet/ToolJet>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

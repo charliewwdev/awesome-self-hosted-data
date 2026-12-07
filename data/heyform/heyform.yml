@@ -1,0 +1,10 @@
+name: "HeyForm"
+description: "Form builder for creating conversational forms for surveys, quizzes, polls and questionnaires that respondents fill in step by step."
+source_url: "https://heyform.net"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/heyform.net.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://heyform.net>\n- Repository: <https://github.com/heyform/heyform>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

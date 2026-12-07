@@ -1,0 +1,11 @@
+name: "4ga Boards"
+description: "A kanban board application with real-time updates, collapsible to-do lists and a dark theme. Teams use it to organize tasks and follow their progress together."
+source_url: "https://4gaboards.com"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "kanban"
+icon_url: "https://icons.duckduckgo.com/ip3/4gaboards.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://4gaboards.com>\n- Repository: <https://github.com/RARgames/4gaBoards>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

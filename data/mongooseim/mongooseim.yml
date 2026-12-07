@@ -1,0 +1,10 @@
+name: "MongooseIM"
+description: "A messaging server built on XMPP, written in Erlang, for operators who need to run chat services for mobile apps with many connected users."
+source_url: "https://www.erlang-solutions.com/products/mongooseim.html"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.erlang-solutions.com.ico"
+markdown: "## Details\n\n- Language: Erlang\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.erlang-solutions.com/products/mongooseim.html>\n- Repository: <https://github.com/esl/MongooseIM>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

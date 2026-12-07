@@ -1,0 +1,11 @@
+name: "MistServer"
+description: "A media streaming server released into the public domain. It accepts live and on-demand streams and delivers them to many device types in many formats."
+source_url: "https://mistserver.org/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/mistserver.org.ico"
+markdown: "## Details\n\n- Language: C++\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mistserver.org/>\n- Repository: <https://github.com/DDVTECH/mistserver>\n\nLicense: Unlicense.\n"
+updated_at: "2026-12-07 18:04"

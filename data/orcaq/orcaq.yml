@@ -1,0 +1,11 @@
+name: "OrcaQ"
+description: "A database client and IDE for querying and browsing several database types, with a built-in AI assistant to help write queries."
+source_url: "https://orca-q.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "databases"
+icon_url: "https://icons.duckduckgo.com/ip3/orca-q.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://orca-q.com>\n- Repository: <https://github.com/cin12211/orca-q>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

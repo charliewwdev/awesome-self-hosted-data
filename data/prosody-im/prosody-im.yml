@@ -1,0 +1,10 @@
+name: "Prosody IM"
+description: "An XMPP server for instant messaging that is configured through plain files and supports a wide range of protocol extensions."
+source_url: "https://prosody.im/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/prosody.im.ico"
+markdown: "## Details\n\n- Language: Lua\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://prosody.im/>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

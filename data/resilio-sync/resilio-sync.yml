@@ -1,0 +1,10 @@
+name: "Resilio Sync"
+description: "A proprietary peer-to-peer tool that synchronizes files between devices without relying on a central cloud service."
+source_url: "https://www.resilio.com/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.resilio.com.ico"
+markdown: "## Links\n\n- Website: <https://www.resilio.com/>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "LiveCodes"
+description: "Code playground that runs in the browser without a backend, supporting frameworks such as React, Vue and Svelte and languages like Python, Go, Ruby and PHP, over 90 in total."
+source_url: "https://livecodes.io/docs/features/self-hosting"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/livecodes.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://livecodes.io/docs/features/self-hosting>\n- Repository: <https://github.com/live-codes/livecodes>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

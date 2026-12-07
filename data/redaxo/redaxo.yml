@@ -1,0 +1,10 @@
+name: "REDAXO"
+description: "A content management system for building websites, with documentation available in German."
+source_url: "https://www.redaxo.org"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.redaxo.org.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.redaxo.org>\n- Repository: <https://github.com/redaxo/core>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

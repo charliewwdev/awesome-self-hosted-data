@@ -1,0 +1,10 @@
+name: "Redlib"
+description: "A privacy-oriented alternative front end for browsing Reddit, descended from the Libreddit project."
+source_url: "https://github.com/redlib-org/redlib"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/redlib-org/redlib>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

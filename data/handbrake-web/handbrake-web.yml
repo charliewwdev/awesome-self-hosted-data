@@ -1,0 +1,10 @@
+name: "HandBrake Web"
+description: "Web interface that drives one or more HandBrake video transcoder instances on a headless machine, so conversions can be queued and monitored from a browser."
+source_url: "https://github.com/TheNickOfTime/handbrake-web"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/TheNickOfTime/handbrake-web>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

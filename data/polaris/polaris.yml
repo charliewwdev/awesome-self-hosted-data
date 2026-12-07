@@ -1,0 +1,12 @@
+name: "Polaris"
+description: "A music streaming server and web player for browsing and playing personal audio libraries, with attention to collections containing many files."
+source_url: "https://github.com/agersant/polaris"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/agersant/polaris>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

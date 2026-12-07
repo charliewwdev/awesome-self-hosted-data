@@ -1,0 +1,11 @@
+name: "Frigate"
+description: "A security camera monitoring system that analyzes video locally with AI, detecting objects such as people and vehicles."
+source_url: "https://frigate.video/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "surveillance"
+icon_url: "https://icons.duckduckgo.com/ip3/frigate.video.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frigate.video/>\n- Repository: <https://github.com/blakeblackshear/frigate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

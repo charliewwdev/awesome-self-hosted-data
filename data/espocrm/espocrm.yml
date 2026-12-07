@@ -1,0 +1,11 @@
+name: "EspoCRM"
+description: "A customer relationship management application with a single-page web front end and a REST API, used by sales and support teams."
+source_url: "https://www.espocrm.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/www.espocrm.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.espocrm.com/>\n- Repository: <https://github.com/espocrm/espocrm>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

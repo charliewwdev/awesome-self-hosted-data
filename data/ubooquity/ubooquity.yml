@@ -1,0 +1,11 @@
+name: "Ubooquity"
+description: "Home server for comic and ebook collections. It runs on multiple platforms and lets you read from a web browser."
+source_url: "https://vaemendis.net/ubooquity/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/vaemendis.net.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Links\n\n- Website: <https://vaemendis.net/ubooquity/>\n"
+updated_at: "2026-12-07 18:04"

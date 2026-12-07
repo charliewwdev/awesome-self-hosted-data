@@ -1,0 +1,11 @@
+name: "tubesync"
+description: "Syncs YouTube channels and playlists into a locally hosted media server, downloading new videos so they appear in your own library."
+source_url: "https://github.com/meeb/tubesync"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/meeb/tubesync>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

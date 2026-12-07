@@ -1,0 +1,10 @@
+name: "TinyFeed"
+description: "Command line tool that turns a list of feeds into a static HTML page, so you can read recent posts from one file without running a server."
+source_url: "https://feed.lovergne.dev/"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/feed.lovergne.dev.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://feed.lovergne.dev/>\n- Repository: <https://github.com/TheBigRoomXXL/tinyfeed>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

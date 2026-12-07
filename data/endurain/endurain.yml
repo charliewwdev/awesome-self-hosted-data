@@ -1,0 +1,10 @@
+name: "Endurain"
+description: "A fitness tracking service that records workouts and activities while leaving users in control of their data and where it is hosted."
+source_url: "https://docs.endurain.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.endurain.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.endurain.com/>\n- Repository: <https://codeberg.org/endurain-project/endurain>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

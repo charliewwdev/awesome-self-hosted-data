@@ -1,0 +1,11 @@
+name: "Hoodik"
+description: "Encrypted cloud storage where files are encrypted on the user's device before upload. The site now offers a managed instance hosted in the EU or US alongside the option to export everything and self-host."
+source_url: "https://hoodik.io"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "source-available"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/hoodik.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://hoodik.io>\n- Repository: <https://github.com/hudikhq/hoodik>\n\nLicense: CC-BY-NC-4.0.\n"
+updated_at: "2026-12-07 18:04"

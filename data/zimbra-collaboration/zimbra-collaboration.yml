@@ -1,0 +1,10 @@
+name: "Zimbra Collaboration"
+description: "Collaboration server providing email and calendar through a web interface, with many integrations for organizations."
+source_url: "https://www.zimbra.com/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zimbra.com.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.zimbra.com/>\n- Repository: <https://github.com/zimbra>\n\nLicense: GPL-2.0, CPAL-1.0.\n"
+updated_at: "2026-12-07 18:04"

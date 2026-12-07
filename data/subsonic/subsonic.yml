@@ -1,0 +1,12 @@
+name: "Subsonic"
+description: "Web-based music streaming server and jukebox. It serves a personal audio library to browsers and mobile apps, and its API is reused by other servers."
+source_url: "http://www.subsonic.org/pages/index.jsp"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "music"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.subsonic.org.ico"
+markdown: "## Links\n\n- Website: <http://www.subsonic.org/pages/index.jsp>\n"
+updated_at: "2026-12-07 18:04"

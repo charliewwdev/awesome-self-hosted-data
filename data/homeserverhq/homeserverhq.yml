@@ -1,0 +1,10 @@
+name: "HomeServerHQ"
+description: "Installer and infrastructure bundle for a home server that sets up email, a VPN and public websites, including on connections behind carrier-grade NAT."
+source_url: "https://www.homeserverhq.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.homeserverhq.com.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.homeserverhq.com/>\n- Repository: <https://github.com/homeserverhq/hshq>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

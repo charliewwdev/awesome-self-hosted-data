@@ -1,0 +1,10 @@
+name: "SiYuan"
+description: "A personal knowledge management application that stresses privacy, written in TypeScript and Go."
+source_url: "https://b3log.org/siyuan/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/b3log.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://b3log.org/siyuan/>\n- Repository: <https://github.com/siyuan-note/siyuan>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

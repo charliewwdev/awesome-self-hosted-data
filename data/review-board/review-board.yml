@@ -1,0 +1,10 @@
+name: "Review Board"
+description: "Code review tool that supports add-ons, used by organizations and projects of every size to examine changes before they merge."
+source_url: "https://www.reviewboard.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.reviewboard.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.reviewboard.org/>\n- Repository: <https://github.com/reviewboard/reviewboard>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

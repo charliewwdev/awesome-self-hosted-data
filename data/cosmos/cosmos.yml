@@ -1,0 +1,10 @@
+name: "Cosmos"
+description: "A server manager and secure gateway for running self-hosted applications, with built-in privacy and security features in front of each app."
+source_url: "https://cosmos-cloud.io/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/cosmos-cloud.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Links\n\n- Website: <https://cosmos-cloud.io/>\n- Repository: <https://github.com/azukaar/Cosmos-Server>\n\nLicense: Apache-2.0, Commons-Clause.\n"
+updated_at: "2026-12-07 18:04"

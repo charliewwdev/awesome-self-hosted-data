@@ -1,0 +1,10 @@
+name: "GitLab"
+description: "Web platform for hosting Git repositories that also includes merge request review, bug tracking, activity streams and wikis."
+source_url: "https://about.gitlab.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/about.gitlab.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n- Deployment: Debian package, Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://about.gitlab.com>\n- Repository: <https://gitlab.com/gitlab-org/gitlab-foss>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

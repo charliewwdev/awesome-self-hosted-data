@@ -1,0 +1,10 @@
+name: "Keeper.sh"
+description: "Calendar synchronization tool that copies events between calendars using iCal or OAuth, with an option to share only anonymized busy or free blocks."
+source_url: "https://keeper.sh/"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/keeper.sh.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://keeper.sh/>\n- Repository: <https://github.com/ridafkih/keeper.sh>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

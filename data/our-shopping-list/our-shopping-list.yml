@@ -1,0 +1,10 @@
+name: "Our Shopping List"
+description: "A shared list app for shopping lists and other small to-do lists that several people, such as a household, update together."
+source_url: "https://codeberg.org/nanawel/our-shopping-list"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/codeberg.org.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://codeberg.org/nanawel/our-shopping-list>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

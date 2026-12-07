@@ -1,0 +1,11 @@
+name: "dpaste"
+description: "A pastebin for sharing text and code snippets, with syntax highlighting options for many languages and short, memorable links to the pasted result."
+source_url: "https://dpaste.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "pastebin"
+icon_url: "https://icons.duckduckgo.com/ip3/dpaste.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dpaste.org/>\n- Repository: <https://github.com/DarrenOfficial/dpaste>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "b1gMail"
+description: "A complete email platform for any web space with PHP and MariaDB. It handles POP3 catchall mailboxes and can work together with Postfix or b1gMailServer."
+source_url: "https://www.b1gmail.eu"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.b1gmail.eu.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.b1gmail.eu>\n- Repository: <https://codeberg.org/b1gMail/b1gMail>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

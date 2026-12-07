@@ -1,0 +1,11 @@
+name: "Immich Kiosk"
+description: "Slideshow application for wall displays and browsers that shows pictures pulled from an Immich photo library."
+source_url: "https://github.com/damongolding/immich-kiosk"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/damongolding/immich-kiosk>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "dayGLANCE"
+description: "Planner for the day with drag-and-drop scheduling, recurring tasks, habits, goals and a Pomodoro timer. Calendars sync via iCal and CalDAV, and data is kept in the browser."
+source_url: "https://dayglance.app"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/dayglance.app.ico"
+markdown: "## Details\n\n- Language: JavaScript\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dayglance.app>\n- Repository: <https://github.com/krelltunez/dayGLANCE>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

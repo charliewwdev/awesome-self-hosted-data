@@ -1,0 +1,10 @@
+name: "Kong"
+description: "API gateway for microservices that sits in front of backend services to route traffic and apply plugins such as authentication and rate limiting."
+source_url: "https://konghq.com/kong/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/konghq.com.ico"
+markdown: "## Details\n\n- Language: Lua\n- Deployment: Docker, Kubernetes, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://konghq.com/kong/>\n- Repository: <https://github.com/Kong/kong>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

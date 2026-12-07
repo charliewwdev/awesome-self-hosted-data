@@ -1,0 +1,10 @@
+name: "Baserow"
+description: "A database builder with a spreadsheet-like interface that lets people without technical training create tables, views and forms. Its site now also covers generating apps from a prompt, automations and AI agents with limited data access."
+source_url: "https://baserow.io/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/baserow.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://baserow.io/>\n- Repository: <https://gitlab.com/baserow/baserow>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

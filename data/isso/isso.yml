@@ -1,0 +1,10 @@
+name: "Isso"
+description: "Commenting server in Python and JavaScript that adds reader comments to a site, meant as a self-hosted replacement for hosted comment services."
+source_url: "https://isso-comments.de/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/isso-comments.de.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://isso-comments.de/>\n- Repository: <https://github.com/isso-comments/isso>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

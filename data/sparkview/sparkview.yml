@@ -1,0 +1,10 @@
+name: "SparkView"
+description: "A browser-based remote access tool deployed in the DMZ that reaches virtual machines, desktops, servers and apps without a VPN client."
+source_url: "https://www.beyondssl.com/en/products/sparkview/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.beyondssl.com.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Links\n\n- Website: <https://www.beyondssl.com/en/products/sparkview/>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "phpBB"
+description: "Forum software with a flat layout, suited to staying connected with a community or running the discussion area of a website."
+source_url: "https://www.phpbb.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/www.phpbb.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.phpbb.com/>\n- Repository: <https://github.com/phpbb/phpbb>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

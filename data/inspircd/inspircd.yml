@@ -1,0 +1,10 @@
+name: "InspIRCd"
+description: "IRC server built in C++ around a module system, which runs on macOS, Windows, BSD and Linux and is used to host chat networks."
+source_url: "https://www.inspircd.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inspircd.org.ico"
+markdown: "## Details\n\n- Language: C++\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.inspircd.org/>\n- Repository: <https://github.com/inspircd/inspircd>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

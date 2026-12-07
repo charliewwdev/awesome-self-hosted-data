@@ -1,0 +1,11 @@
+name: "ezbookkeeping"
+description: "A personal bookkeeping app that you host yourself, with a small footprint, for recording income and spending."
+source_url: "https://ezbookkeeping.mayswind.net/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ezbookkeeping.mayswind.net.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ezbookkeeping.mayswind.net/>\n- Repository: <https://github.com/mayswind/ezbookkeeping>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "eigenfocus"
+description: "Application for planning projects, managing them and tracking time, suitable for individuals as well as multi-person teams."
+source_url: "https://eigenfocus.com/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/eigenfocus.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://eigenfocus.com/>\n"
+updated_at: "2026-12-07 18:04"

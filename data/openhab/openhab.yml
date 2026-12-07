@@ -1,0 +1,11 @@
+name: "openHAB"
+description: "Home automation software that works across vendors and technologies, connecting different smart devices under one set of rules and interfaces."
+source_url: "https://www.openhab.org"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openhab.org.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openhab.org>\n- Repository: <https://github.com/openhab/openhab-core>\n\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

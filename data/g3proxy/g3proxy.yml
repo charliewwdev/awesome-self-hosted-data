@@ -1,0 +1,10 @@
+name: "g3proxy"
+description: "Forward proxy that can chain to other proxies, inspect protocols, intercept TLS traffic (MITM), adapt content over ICAP and work transparently."
+source_url: "https://g3-project.readthedocs.io/projects/g3proxy/en/latest/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/g3-project.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://g3-project.readthedocs.io/projects/g3proxy/en/latest/>\n- Repository: <https://github.com/bytedance/g3/tree/master/g3proxy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

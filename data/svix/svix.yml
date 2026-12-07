@@ -1,0 +1,10 @@
+name: "Svix"
+description: "Service that sends webhooks on behalf of API providers. It handles delivery and retries so a product team does not have to build that infrastructure itself."
+source_url: "https://svix.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/svix.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://svix.com>\n- Repository: <https://github.com/svix/svix-webhooks>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

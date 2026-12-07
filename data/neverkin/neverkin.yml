@@ -1,0 +1,10 @@
+name: "Neverkin"
+description: "A collaborative writing and worldbuilding app that also supports planning tabletop role-playing sessions, with tools to organize notes and stories."
+source_url: "https://neverkin.com/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/neverkin.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://neverkin.com/>\n- Repository: <https://github.com/Tenebrie/neverkin>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

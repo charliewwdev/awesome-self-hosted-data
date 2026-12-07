@@ -1,0 +1,10 @@
+name: "SnapOtter"
+description: "More than 200 tools in the browser to edit or convert pictures, video, audio and PDF files. Examples: layered image editor, OCR, transcription and batch runs."
+source_url: "https://snapotter.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/snapotter.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://snapotter.com>\n- Repository: <https://github.com/snapotter-hq/SnapOtter>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

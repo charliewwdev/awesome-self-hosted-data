@@ -1,0 +1,11 @@
+name: "Nogon"
+description: "A personal web search engine that automatically indexes the sites you visit. It offers offline previews, local file search, multiple users and optional semantic search."
+source_url: "https://nogon.eu/"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/nogon.eu.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nogon.eu/>\n- Repository: <https://github.com/asciimoo/nogon>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

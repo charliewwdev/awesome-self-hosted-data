@@ -1,0 +1,11 @@
+name: "Zim"
+description: "Graphical text editor for maintaining a collection of wiki pages, where pages hold links to other pages, basic formatting and images."
+source_url: "https://zim-wiki.org/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/zim-wiki.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zim-wiki.org/>\n- Repository: <https://github.com/zim-desktop-wiki/zim-desktop-wiki>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Radarr"
+description: "A movie collection manager that finds and downloads films through Usenet and BitTorrent, developed as a fork of Sonarr."
+source_url: "https://radarr.video/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/radarr.video.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://radarr.video/>\n- Repository: <https://github.com/Radarr/Radarr>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

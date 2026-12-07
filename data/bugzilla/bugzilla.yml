@@ -1,0 +1,10 @@
+name: "Bugzilla"
+description: "A general-purpose bug tracker and testing tool that originated within the Mozilla project and is used by many software teams."
+source_url: "https://www.bugzilla.org/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bugzilla.org.ico"
+markdown: "## Details\n\n- Language: Perl\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.bugzilla.org/>\n- Repository: <https://github.com/bugzilla/bugzilla>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Maza ad blocking"
+description: "Ad blocker that runs locally through the operating system on the user's own computer, working like a network-wide blocker but without separate hardware."
+source_url: "https://maza-ad-blocking.andros.dev/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/maza-ad-blocking.andros.dev.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://maza-ad-blocking.andros.dev/>\n- Repository: <https://github.com/tanrax/maza-ad-blocking>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

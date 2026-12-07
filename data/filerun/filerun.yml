@@ -1,0 +1,10 @@
+name: "FileRun"
+description: "A file management solution for storing and accessing files, with integrations for Google and Office document editing."
+source_url: "https://filerun.com/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/filerun.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://filerun.com/>\n"
+updated_at: "2026-12-07 18:04"

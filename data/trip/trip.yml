@@ -1,0 +1,11 @@
+name: "TRIP"
+description: "Minimal map tracker for points of interest and trip planner, where you mark places on a map and organize them into trips."
+source_url: "https://itskovacs-trip.netlify.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "travel"
+icon_url: "https://icons.duckduckgo.com/ip3/itskovacs-trip.netlify.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://itskovacs-trip.netlify.app/>\n- Repository: <https://github.com/itskovacs/trip>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

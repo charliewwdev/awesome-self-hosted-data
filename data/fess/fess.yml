@@ -1,0 +1,11 @@
+name: "Fess"
+description: "An enterprise search server that crawls websites, file systems and other sources and offers a search interface over the collected content."
+source_url: "https://fess.codelibs.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/fess.codelibs.org.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fess.codelibs.org/>\n- Repository: <https://github.com/codelibs/fess>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

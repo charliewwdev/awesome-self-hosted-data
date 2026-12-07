@@ -1,0 +1,11 @@
+name: "Exim"
+description: "Mail transfer agent from Cambridge University, used by administrators to route and deliver email on Unix-like systems."
+source_url: "https://www.exim.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.exim.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.exim.org/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

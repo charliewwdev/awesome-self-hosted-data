@@ -1,0 +1,10 @@
+name: "Tinyproxy"
+description: "Small HTTP and HTTPS proxy daemon. It is used where a compact forward proxy is needed, for example on routers or small servers."
+source_url: "https://tinyproxy.github.io/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyproxy.github.io.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tinyproxy.github.io/>\n- Repository: <https://github.com/tinyproxy/tinyproxy>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

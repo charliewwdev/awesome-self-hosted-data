@@ -1,0 +1,10 @@
+name: "Erxes"
+description: "A platform that brings marketing, sales and customer service tools together so businesses can reach and support their customers."
+source_url: "https://erxes.io/install/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/erxes.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Links\n\n- Website: <https://erxes.io/install/>\n- Repository: <https://github.com/erxes/erxes>\n\nLicense: AGPL-3.0, Commons-Clause.\n"
+updated_at: "2026-12-07 18:04"

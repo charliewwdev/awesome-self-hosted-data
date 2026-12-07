@@ -1,0 +1,11 @@
+name: "PrivMX WebMail"
+description: "A browser-based email platform that encrypts messages end to end and relies on its own independent public key infrastructure."
+source_url: "https://privmx.com"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/privmx.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://privmx.com>\n"
+updated_at: "2026-12-07 18:04"

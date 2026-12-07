@@ -1,0 +1,10 @@
+name: "BookStack"
+description: "A documentation platform that organizes content like a physical library, grouping pages into chapters and books, for teams that keep internal knowledge."
+source_url: "https://www.bookstackapp.com/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bookstackapp.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.bookstackapp.com/>\n- Repository: <https://codeberg.org/bookstack/bookstack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

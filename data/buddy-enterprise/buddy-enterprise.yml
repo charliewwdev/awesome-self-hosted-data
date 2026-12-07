@@ -1,0 +1,10 @@
+name: "Buddy Enterprise"
+description: "A DevOps platform for building, testing and deploying software through pipelines, offered with an on-premises edition. Its site now presents it as a platform engineering suite with an AI assistant."
+source_url: "https://buddy.works/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/buddy.works.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Links\n\n- Website: <https://buddy.works/>\n"
+updated_at: "2026-12-07 18:04"

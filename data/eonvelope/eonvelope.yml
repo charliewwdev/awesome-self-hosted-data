@@ -1,0 +1,11 @@
+name: "Eonvelope"
+description: "An email archiving application that keeps copies of messages so they can be preserved and searched for a very long time."
+source_url: "https://dacid99.gitlab.io/eonvelope"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/dacid99.gitlab.io.ico"
+markdown: "## Details\n\n- Deployment: Kubernetes, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dacid99.gitlab.io/eonvelope>\n- Repository: <https://gitlab.com/dacid99/eonvelope>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

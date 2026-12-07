@@ -1,0 +1,11 @@
+name: "EMQX"
+description: "A scalable MQTT broker for connecting very large fleets of IoT devices in a cluster and processing their real-time messages."
+source_url: "https://www.emqx.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/www.emqx.com.ico"
+markdown: "## Details\n\n- Language: Erlang\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.emqx.com/>\n- Repository: <https://github.com/emqx/emqx>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

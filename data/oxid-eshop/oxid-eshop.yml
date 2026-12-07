@@ -1,0 +1,10 @@
+name: "OXID eShop"
+description: "E-commerce software for building online stores, offering a broad range of features that merchants can extend."
+source_url: "https://oxid-esales.com/entwicklung"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/oxid-esales.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://oxid-esales.com/entwicklung>\n"
+updated_at: "2026-12-07 18:04"

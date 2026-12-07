@@ -1,0 +1,11 @@
+name: "OTOBO"
+description: "Ticketing system accessed through the web, used by support teams for IT service management, help desks and customer support, with adaptable workflows."
+source_url: "https://otobo.io/en/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "help-desk"
+icon_url: "https://icons.duckduckgo.com/ip3/otobo.io.ico"
+markdown: "## Details\n\n- Language: Perl\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://otobo.io/en/>\n- Repository: <https://github.com/RotherOSS/otobo>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

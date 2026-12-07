@@ -1,0 +1,10 @@
+name: "Tasmota"
+description: "Firmware for ESP-based devices giving full local control. Devices can be driven through MQTT, a web UI, HTTP or serial, and automated with timers, rules or scripts."
+source_url: "https://tasmota.github.io/docs/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tasmota.github.io.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tasmota.github.io/docs/>\n- Repository: <https://github.com/arendst/Tasmota>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

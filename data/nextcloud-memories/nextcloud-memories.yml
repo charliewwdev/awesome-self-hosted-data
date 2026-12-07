@@ -1,0 +1,11 @@
+name: "Nextcloud Memories"
+description: "A photo management app that runs inside Nextcloud, offering a timeline view, albums, sharing and organization tools for personal photo collections."
+source_url: "https://memories.gallery/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/memories.gallery.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://memories.gallery/>\n- Repository: <https://github.com/pulsejet/memories>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

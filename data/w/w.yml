@@ -1,0 +1,11 @@
+name: "W"
+description: "Multi-user wiki engine that stores pages in flat files. Pages are written in Markdown, HTML, CSS and JavaScript, and each page can have its own style."
+source_url: "https://w.club1.fr"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/w.club1.fr.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://w.club1.fr>\n- Repository: <https://github.com/vincent-peugnet/wcms>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

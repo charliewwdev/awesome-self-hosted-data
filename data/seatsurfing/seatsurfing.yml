@@ -1,0 +1,10 @@
+name: "Seatsurfing"
+description: "A web app for booking seats, desks and rooms in an office, used by companies that share workspaces between employees."
+source_url: "https://seatsurfing.io/"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/seatsurfing.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://seatsurfing.io/>\n- Repository: <https://github.com/seatsurfing/seatsurfing>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

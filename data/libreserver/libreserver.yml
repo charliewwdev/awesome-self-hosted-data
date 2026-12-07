@@ -1,0 +1,10 @@
+name: "LibreServer"
+description: "Home server configuration built on Debian that sets up a collection of self-hosted services on a personal machine."
+source_url: "https://libreserver.org/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/libreserver.org.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://libreserver.org/>\n- Repository: <https://github.com/bashrc2/libreserver>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

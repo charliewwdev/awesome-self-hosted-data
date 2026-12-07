@@ -1,0 +1,11 @@
+name: "OpenSSH SFTP server"
+description: "The secure file transfer service that comes with OpenSSH, used to upload and download files over an encrypted SSH connection."
+source_url: "https://www.openssh.org/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openssh.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openssh.org/>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 18:04"

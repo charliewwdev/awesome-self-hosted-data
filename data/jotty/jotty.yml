@@ -1,0 +1,10 @@
+name: "Jotty"
+description: "Application for personal notes and checklists that stores its content as plain files rather than in a database."
+source_url: "https://jotty.page"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jotty.page.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jotty.page>\n- Repository: <https://github.com/fccview/jotty>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

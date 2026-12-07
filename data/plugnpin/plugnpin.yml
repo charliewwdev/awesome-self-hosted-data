@@ -1,0 +1,11 @@
+name: "PlugNPiN"
+description: "Watches Docker containers for particular labels, then creates matching local DNS records in Pi-Hole or AdGuard Home and registers proxy hosts through Nginx Proxy Manager."
+source_url: "https://deepspace2.github.io/PlugNPiN"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "dns"
+icon_url: "https://icons.duckduckgo.com/ip3/deepspace2.github.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://deepspace2.github.io/PlugNPiN>\n- Repository: <https://github.com/DeepSpace2/PlugNPiN>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

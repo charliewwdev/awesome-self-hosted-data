@@ -1,0 +1,10 @@
+name: "Tolgee"
+description: "Localization platform for developers and translators. It allows translating strings directly inside the running application being developed."
+source_url: "https://tolgee.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tolgee.io.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tolgee.io>\n- Repository: <https://github.com/tolgee/tolgee-platform>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

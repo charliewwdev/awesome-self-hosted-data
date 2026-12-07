@@ -1,0 +1,10 @@
+name: "Wallabag"
+description: "Web application, formerly called Poche, for saving articles to read later in a cleaned-up, readable layout."
+source_url: "https://www.wallabag.org"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wallabag.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.wallabag.org>\n- Repository: <https://github.com/wallabag/wallabag>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

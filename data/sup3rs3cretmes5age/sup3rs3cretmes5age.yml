@@ -1,0 +1,10 @@
+name: "Sup3rS3cretMes5age"
+description: "Service for sharing one-time secret messages, using HashiCorp Vault to store the secrets. It is meant to be quick to deploy and to use."
+source_url: "https://github.com/algolia/sup3rS3cretMes5age"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/algolia/sup3rS3cretMes5age>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

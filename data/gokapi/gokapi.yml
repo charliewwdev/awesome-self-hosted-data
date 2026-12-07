@@ -1,0 +1,10 @@
+name: "Gokapi"
+description: "A file sharing server where uploads expire after a set number of downloads or days, and only the administrator can upload."
+source_url: "https://github.com/Forceu/gokapi"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Forceu/gokapi>\n- Repository: <https://github.com/Forceu/Gokapi>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

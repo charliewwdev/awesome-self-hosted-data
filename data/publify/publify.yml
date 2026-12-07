@@ -1,0 +1,10 @@
+name: "Publify"
+description: "A web publishing application for blogs and sites, written in Ruby on Rails with the usual tools for writing and managing posts."
+source_url: "https://publify.github.io/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/publify.github.io.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://publify.github.io/>\n- Repository: <https://github.com/publify/publify>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

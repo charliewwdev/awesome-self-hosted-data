@@ -1,0 +1,11 @@
+name: "NodeBB"
+description: "Forum software built on Node.js for community discussion boards, with real-time updates and support for plugins."
+source_url: "https://nodebb.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/nodebb.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nodebb.org/>\n- Repository: <https://github.com/NodeBB/NodeBB>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

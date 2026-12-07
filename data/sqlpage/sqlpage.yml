@@ -1,0 +1,10 @@
+name: "SQLPage"
+description: "A website builder in which dynamic pages are written using only SQL queries, for people who work mostly with databases."
+source_url: "https://sql-page.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sql-page.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sql-page.com>\n- Repository: <https://github.com/sqlpage/SQLPage>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Tiledesk"
+description: "Customer engagement platform covering lead generation through after-sales support. It supports live agents across channels such as WhatsApp and websites, plus AI chatbots."
+source_url: "https://tiledesk.com"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tiledesk.com.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tiledesk.com>\n- Repository: <https://github.com/Tiledesk/tiledesk>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

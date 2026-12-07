@@ -1,0 +1,10 @@
+name: "bitmagnet"
+description: "A BitTorrent indexer that crawls the DHT, classifies content and provides torrent search through a web interface, a GraphQL API and Servarr integration."
+source_url: "https://bitmagnet.io"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bitmagnet.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bitmagnet.io>\n- Repository: <https://github.com/bitmagnet-io/bitmagnet>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

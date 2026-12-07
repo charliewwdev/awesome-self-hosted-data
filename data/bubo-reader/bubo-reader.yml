@@ -1,0 +1,10 @@
+name: "Bubo Reader"
+description: "An RSS feed reader with a deliberately minimal design, for people who want to follow feeds in a plain page."
+source_url: "https://github.com/georgemandis/bubo-rss"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/georgemandis/bubo-rss>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

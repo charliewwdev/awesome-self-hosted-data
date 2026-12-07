@@ -1,0 +1,10 @@
+name: "OpenStreetMap"
+description: "Software that powers a community-built, freely editable map of the whole world, which groups and developers can host on their own."
+source_url: "https://www.openstreetmap.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openstreetmap.org.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openstreetmap.org/>\n- Repository: <https://github.com/openstreetmap/openstreetmap-website>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

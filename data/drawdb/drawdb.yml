@@ -1,0 +1,11 @@
+name: "drawDB"
+description: "Online editor for designing database schemas visually or in DBML, with SQL export for several engines including MySQL, PostgreSQL, SQLite and Oracle."
+source_url: "https://www.drawdb.app"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "databases"
+icon_url: "https://icons.duckduckgo.com/ip3/www.drawdb.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.drawdb.app>\n- Repository: <https://github.com/drawdb-io/drawdb>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

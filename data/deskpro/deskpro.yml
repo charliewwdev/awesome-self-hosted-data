@@ -1,0 +1,11 @@
+name: "Deskpro"
+description: "An on-premise help desk platform covering email, chat and voice support plus a published help center. The source code is viewable and an API is provided."
+source_url: "https://www.deskpro.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "help-desk"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deskpro.com.ico"
+markdown: "## Links\n\n- Website: <https://www.deskpro.com/>\n"
+updated_at: "2026-12-07 18:04"

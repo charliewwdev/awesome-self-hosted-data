@@ -1,0 +1,12 @@
+name: "IHateMoney"
+description: "Web app for keeping track of shared expenses in a group, such as housemates or travel companions, and working out who owes whom."
+source_url: "https://ihatemoney.org/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "travel"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ihatemoney.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ihatemoney.org/>\n- Repository: <https://github.com/spiral-project/ihatemoney>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

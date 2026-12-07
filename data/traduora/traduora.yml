@@ -1,0 +1,10 @@
+name: "Traduora"
+description: "Translation management platform for teams, where translators and developers share a place to manage strings across languages."
+source_url: "https://traduora.co"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/traduora.co.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://traduora.co>\n- Repository: <https://github.com/ever-co/traduora>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

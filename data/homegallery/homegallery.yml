@@ -1,0 +1,11 @@
+name: "HomeGallery"
+description: "Web gallery for personal photo and video collections with tagging, a layout that works on phones, and AI-assisted search for finding images."
+source_url: "https://home-gallery.org"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/home-gallery.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://home-gallery.org>\n- Repository: <https://github.com/xemle/home-gallery>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

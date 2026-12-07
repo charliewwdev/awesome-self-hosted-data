@@ -1,0 +1,10 @@
+name: "Signature PDF"
+description: "A web tool for signing and editing PDFs, with features for collaboration, organization, compression and metadata changes."
+source_url: "https://github.com/24eme/signaturepdf"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/24eme/signaturepdf>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

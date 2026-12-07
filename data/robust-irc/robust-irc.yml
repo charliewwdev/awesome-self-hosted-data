@@ -1,0 +1,10 @@
+name: "Robust IRC"
+description: "A distributed IRC server built on the RobustSession protocol, designed so that network splits do not interrupt chat."
+source_url: "https://robustirc.net/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/robustirc.net.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://robustirc.net/>\n- Repository: <https://github.com/robustirc/robustirc>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Paperless-ngx"
+description: "A document archive that scans, indexes and stores paper documents so they can be searched later, developed as a community fork of the original Paperless."
+source_url: "https://docs.paperless-ngx.com/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.paperless-ngx.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.paperless-ngx.com/>\n- Repository: <https://github.com/paperless-ngx/paperless-ngx>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

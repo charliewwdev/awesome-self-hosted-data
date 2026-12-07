@@ -1,0 +1,10 @@
+name: "Superdesk"
+description: "Platform for newsrooms covering the full workflow of news: creating and producing stories, curating them, distributing them and publishing them."
+source_url: "https://superdesk.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/superdesk.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://superdesk.org/>\n- Repository: <https://github.com/superdesk/superdesk>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

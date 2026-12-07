@@ -1,0 +1,11 @@
+name: "Element"
+description: "A client for the Matrix chat network, available on the web, iOS and Android, used for messaging and calls over a federated protocol."
+source_url: "https://element.io"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/element.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://element.io>\n- Repository: <https://github.com/element-hq/element-web>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

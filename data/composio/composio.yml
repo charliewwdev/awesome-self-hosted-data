@@ -1,0 +1,10 @@
+name: "Composio"
+description: "An integration platform that connects AI agents and language models to a catalog of over two thousand third-party apps and custom tools, with controls over what the agent may do."
+source_url: "https://composio.dev/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/composio.dev.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Links\n\n- Website: <https://composio.dev/>\n- Repository: <https://github.com/ComposioHQ/composio>\n\nLicense: Elastic-2.0.\n"
+updated_at: "2026-12-07 18:04"

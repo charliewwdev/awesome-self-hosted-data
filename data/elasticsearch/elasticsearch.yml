@@ -1,0 +1,10 @@
+name: "ElasticSearch"
+description: "A distributed search and analytics engine with a REST API, used to index large amounts of data and query it quickly."
+source_url: "https://www.elastic.co/elasticsearch/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/www.elastic.co.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Links\n\n- Website: <https://www.elastic.co/elasticsearch/>\n- Repository: <https://github.com/elastic/elasticsearch>\n\nLicense: SSPL-1.0.\n"
+updated_at: "2026-12-07 18:04"

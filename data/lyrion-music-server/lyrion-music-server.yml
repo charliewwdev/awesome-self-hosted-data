@@ -1,0 +1,11 @@
+name: "Lyrion Music Server"
+description: "Server software for controlling Squeezebox and Slim Devices players and compatible hardware, formerly named Logitech Media Server."
+source_url: "https://lyrion.org/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/lyrion.org.ico"
+markdown: "## Details\n\n- Language: Perl\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lyrion.org/>\n- Repository: <https://github.com/LMS-Community/slimserver>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

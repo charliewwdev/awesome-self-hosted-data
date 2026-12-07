@@ -1,0 +1,10 @@
+name: "Haven"
+description: "Private blogging system for writing in markdown, with a built-in RSS reader so posts and followed feeds live in the same place."
+source_url: "https://havenweb.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/havenweb.org.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://havenweb.org/>\n- Repository: <https://github.com/havenweb/haven>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

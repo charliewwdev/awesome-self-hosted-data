@@ -1,0 +1,11 @@
+name: "Kavita"
+description: "Server and web reader for e-books, manga, comics and PDFs, with user accounts, ratings, reviews and metadata support across platforms."
+source_url: "https://www.kavitareader.com/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kavitareader.com.ico"
+markdown: "## Details\n\n- Language: .NET\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kavitareader.com/>\n- Repository: <https://github.com/Kareadita/Kavita>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Akaunting"
+description: "An accounting application for small businesses and freelancers. It covers invoicing, expenses and financial reports through a web interface."
+source_url: "https://akaunting.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "source-available"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/akaunting.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://akaunting.com/>\n- Repository: <https://github.com/akaunting/akaunting>\n\nLicense: BUSL-1.1.\n"
+updated_at: "2026-12-07 18:04"

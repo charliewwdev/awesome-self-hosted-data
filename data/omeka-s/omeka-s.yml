@@ -1,0 +1,10 @@
+name: "Omeka S"
+description: "Publishing software for libraries, museums and other institutions that want to link their digital heritage collections to related material on the web."
+source_url: "https://omeka.org/s/"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/omeka.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://omeka.org/s/>\n- Repository: <https://github.com/omeka/omeka-s>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

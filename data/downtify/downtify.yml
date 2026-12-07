@@ -1,0 +1,11 @@
+name: "Downtify"
+description: "A tool that downloads Spotify tracks and saves them with album art and metadata, for people who want local copies of their music."
+source_url: "https://downtify.henriquesebastiao.com"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/downtify.henriquesebastiao.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://downtify.henriquesebastiao.com>\n- Repository: <https://github.com/henriquesebastiao/downtify>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

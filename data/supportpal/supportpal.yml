@@ -1,0 +1,11 @@
+name: "SupportPal"
+description: "Commercial help desk application for handling customer support tickets, hosted on your own server. Support teams use it to manage requests and answers."
+source_url: "https://www.supportpal.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "help-desk"
+icon_url: "https://icons.duckduckgo.com/ip3/www.supportpal.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://www.supportpal.com/>\n"
+updated_at: "2026-12-07 18:04"

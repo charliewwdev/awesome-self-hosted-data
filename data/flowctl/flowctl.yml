@@ -1,0 +1,10 @@
+name: "flowctl"
+description: "A self-service workflow execution platform that supports approvals, remote execution and scheduling for operations and engineering teams."
+source_url: "https://flowctl.net"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/flowctl.net.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flowctl.net>\n- Repository: <https://github.com/cvhariharan/flowctl>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "TYPO3"
+description: "Content management system for building and running websites, with a large community and extensive extension options for complex projects."
+source_url: "https://typo3.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/typo3.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typo3.org/>\n- Repository: <https://github.com/TYPO3/typo3>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

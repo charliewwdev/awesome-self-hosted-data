@@ -1,0 +1,11 @@
+name: "Mylar3"
+description: "An automated downloader for comic books in cbr and cbz formats that works with Usenet and torrent sources, for readers building a digital comic library."
+source_url: "https://mylar.nerdfirehurricane.com/"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/mylar.nerdfirehurricane.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mylar.nerdfirehurricane.com/>\n- Repository: <https://github.com/MylarComics/mylar3>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

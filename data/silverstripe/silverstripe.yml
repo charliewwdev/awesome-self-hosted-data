@@ -1,0 +1,10 @@
+name: "SilverStripe"
+description: "A content management system built on an MVC framework, for building and editing websites."
+source_url: "https://www.silverstripe.org"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.silverstripe.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.silverstripe.org>\n- Repository: <https://github.com/silverstripe>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

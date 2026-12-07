@@ -1,0 +1,10 @@
+name: "Artalk"
+description: "A comment system written in Go that site owners embed into their pages. It is meant to be small and configurable for personal sites and blogs."
+source_url: "https://artalk.js.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/artalk.js.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://artalk.js.org/>\n- Repository: <https://github.com/ArtalkJS/Artalk>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

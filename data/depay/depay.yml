@@ -1,0 +1,11 @@
+name: "DePay"
+description: "A payment tool for accepting Web3 payments that go peer-to-peer straight to the merchant's own crypto wallet, without an intermediary holding the funds."
+source_url: "https://depay.com"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/depay.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://depay.com>\n- Repository: <https://github.com/DePayFi/widgets>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

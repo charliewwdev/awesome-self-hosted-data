@@ -1,0 +1,11 @@
+name: "Cyrus IMAP"
+description: "A server for email over IMAP and POP3 that also handles contacts and calendars, used by mail administrators."
+source_url: "https://www.cyrusimap.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cyrusimap.org.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.cyrusimap.org/>\n- Repository: <https://github.com/cyrusimap/cyrus-imapd>\n\nLicense: BSD-3-Clause-Attribution.\n"
+updated_at: "2026-12-07 18:04"

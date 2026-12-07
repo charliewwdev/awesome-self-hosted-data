@@ -1,0 +1,11 @@
+name: "Bar Assistant"
+description: "A home bar manager where you record your ingredients, search for cocktails you can make with them, and write your own cocktail recipes."
+source_url: "https://barassistant.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "recipes"
+icon_url: "https://icons.duckduckgo.com/ip3/barassistant.app.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://barassistant.app/>\n- Repository: <https://github.com/karlomikus/bar-assistant>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

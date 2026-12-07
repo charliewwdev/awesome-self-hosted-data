@@ -1,0 +1,10 @@
+name: "Shaper"
+description: "A tool for building data dashboards using only SQL queries, running on DuckDB, for analysts who prefer writing SQL over using a visual builder."
+source_url: "https://taleshape.com/shaper/docs"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/taleshape.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://taleshape.com/shaper/docs>\n- Repository: <https://github.com/taleshape-com/shaper>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

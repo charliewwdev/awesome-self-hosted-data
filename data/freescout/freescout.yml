@@ -1,0 +1,11 @@
+name: "FreeScout"
+description: "A help desk and shared mailbox application that handles customer support by email for teams."
+source_url: "https://freescout.net/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "help-desk"
+icon_url: "https://icons.duckduckgo.com/ip3/freescout.net.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://freescout.net/>\n- Repository: <https://github.com/freescout-help-desk/freescout>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

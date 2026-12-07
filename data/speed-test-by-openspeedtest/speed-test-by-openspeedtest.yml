@@ -1,0 +1,10 @@
+name: "Speed Test by OpenSpeedTest™"
+description: "An HTML5 tool for measuring network speed and performance from a web browser, used to check links on a local network."
+source_url: "https://openspeedtest.com/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/openspeedtest.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openspeedtest.com/>\n- Repository: <https://github.com/openspeedtest/Speed-Test>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

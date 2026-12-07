@@ -1,0 +1,10 @@
+name: "Easypanel"
+description: "A server control panel built on Docker that lets users deploy and manage applications and services on their own servers through a web interface."
+source_url: "https://easypanel.io"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/easypanel.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://easypanel.io>\n"
+updated_at: "2026-12-07 18:04"

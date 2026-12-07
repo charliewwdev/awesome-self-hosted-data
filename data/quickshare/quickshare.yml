@@ -1,0 +1,10 @@
+name: "QuickShare"
+description: "A file sharing tool for moving files quickly between different devices through a web interface."
+source_url: "https://ihexxa.github.io/quickshare.site/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ihexxa.github.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ihexxa.github.io/quickshare.site/>\n- Repository: <https://github.com/ihexxa/quickshare>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

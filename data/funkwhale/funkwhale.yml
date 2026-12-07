@@ -1,0 +1,11 @@
+name: "Funkwhale"
+description: "A web-based, multi-user music server for hosting and listening to audio collections, shared with a community."
+source_url: "https://dev.funkwhale.audio/funkwhale"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/dev.funkwhale.audio.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dev.funkwhale.audio/funkwhale>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

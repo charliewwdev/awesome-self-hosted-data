@@ -1,0 +1,11 @@
+name: "3CX"
+description: "A business phone system (PBX) with call queues, web meetings, chat on websites and social media messaging in one product. Organizations run it on their own infrastructure."
+source_url: "https://www.3cx.com/pbx/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "voip"
+icon_url: "https://icons.duckduckgo.com/ip3/www.3cx.com.ico"
+markdown: "## Links\n\n- Website: <https://www.3cx.com/pbx/>\n"
+updated_at: "2026-12-07 18:04"

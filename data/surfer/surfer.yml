@@ -1,0 +1,10 @@
+name: "Surfer"
+description: "Static file server with a web interface for managing the files it serves. Useful for hosting small sites or file collections that you upload from a browser."
+source_url: "https://git.cloudron.io/cloudron/surfer"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git.cloudron.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git.cloudron.io/cloudron/surfer>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

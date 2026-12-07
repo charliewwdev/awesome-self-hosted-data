@@ -1,0 +1,11 @@
+name: "Assets"
+description: "A personal tool for tracking your net worth and investments in one place, giving individuals an overview of what they own."
+source_url: "https://github.com/venil7/assets"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://github.com/venil7/assets>\n"
+updated_at: "2026-12-07 18:04"

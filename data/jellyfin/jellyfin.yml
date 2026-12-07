@@ -1,0 +1,12 @@
+name: "Jellyfin"
+description: "Server for streaming your music, films, books, comics and pictures, with transcoding. Clients exist for Kodi, iOS, Android TV, Roku and other platforms."
+source_url: "https://jellyfin.org"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/jellyfin.org.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Debian package, Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jellyfin.org>\n- Repository: <https://github.com/jellyfin/jellyfin>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

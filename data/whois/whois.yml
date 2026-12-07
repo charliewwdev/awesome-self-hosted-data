@@ -1,0 +1,10 @@
+name: "whois"
+description: "API for WHOIS and RDAP lookups on domain names, IPs, CIDR ranges and ASNs. Returns consistent JSON, caches results, supports key-based authentication, batch lookups and MCP integration."
+source_url: "https://github.com/KincaidYang/whois"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/KincaidYang/whois>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

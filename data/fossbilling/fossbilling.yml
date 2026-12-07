@@ -1,0 +1,10 @@
+name: "FOSSBilling"
+description: "Automation system for web hosting and billing, with connections to cPanel, WHM and HestiaCP and a complete, extensible API."
+source_url: "https://fossbilling.org/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/fossbilling.org.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fossbilling.org/>\n- Repository: <https://github.com/FOSSBilling/FOSSBilling>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

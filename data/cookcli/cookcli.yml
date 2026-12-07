@@ -1,0 +1,11 @@
+name: "CookCLI"
+description: "A command-line tool for meal planning and shopping lists built on Cooklang recipes. It works in UNIX scripts and includes a web server."
+source_url: "https://cooklang.org"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "recipes"
+icon_url: "https://icons.duckduckgo.com/ip3/cooklang.org.ico"
+markdown: "## Details\n\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cooklang.org>\n- Repository: <https://github.com/cooklang/cookcli>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

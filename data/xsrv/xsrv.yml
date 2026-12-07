@@ -1,0 +1,10 @@
+name: "xsrv"
+description: "Tool for installing and managing services and applications on your own servers, driven by automation scripts."
+source_url: "https://xsrv.readthedocs.io/"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/xsrv.readthedocs.io.ico"
+markdown: "## Details\n\n- Language: Shell\n- Deployment: Ansible\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://xsrv.readthedocs.io/>\n- Repository: <https://github.com/nodiscc/xsrv>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

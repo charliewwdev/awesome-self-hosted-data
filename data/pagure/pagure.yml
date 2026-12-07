@@ -1,0 +1,11 @@
+name: "Pagure"
+description: "A Git-centered forge for hosting code, issues and pull requests, with features that support federated and decentralized development."
+source_url: "https://pagure.io/pagure"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/pagure.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pagure.io/pagure>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

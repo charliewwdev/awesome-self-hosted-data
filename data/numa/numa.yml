@@ -1,0 +1,11 @@
+name: "Numa"
+description: "A DNS resolver that blocks ads, validates DNSSEC and supports DoH, DoT and Oblivious DoH. It ships as a single Rust binary and lets users define local domains."
+source_url: "https://numa.rs/"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "dns"
+icon_url: "https://icons.duckduckgo.com/ip3/numa.rs.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker, Nix\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://numa.rs/>\n- Repository: <https://github.com/razvandimescu/numa>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "docker-mailserver"
+description: "A full mail server packaged in a container, covering SMTP, IMAP, LDAP, spam and virus filtering, and configured through files instead of an SQL database."
+source_url: "https://docker-mailserver.github.io/docker-mailserver/edge/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/docker-mailserver.github.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docker-mailserver.github.io/docker-mailserver/edge/>\n- Repository: <https://github.com/docker-mailserver/docker-mailserver>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

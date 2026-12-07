@@ -1,0 +1,11 @@
+name: "SuiteCRM"
+description: "Customer relationship management application for businesses. It tracks accounts, contacts, leads and sales activity, and is aimed at larger organizations."
+source_url: "https://suitecrm.com"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/suitecrm.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://suitecrm.com>\n- Repository: <https://github.com/SuiteCRM/SuiteCRM>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

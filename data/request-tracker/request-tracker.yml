@@ -1,0 +1,10 @@
+name: "Request Tracker"
+description: "An issue tracking system built for enterprises, handling support requests and tickets across teams."
+source_url: "https://requesttracker.com/request-tracker/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/requesttracker.com.ico"
+markdown: "## Details\n\n- Language: Perl\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://requesttracker.com/request-tracker/>\n- Repository: <https://github.com/bestpractical/rt>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Thumbor"
+description: "Imaging service that crops, resizes, filters and optimizes images on demand through URL parameters, so one original can serve many output sizes."
+source_url: "http://thumbor.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/thumbor.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <http://thumbor.org/>\n- Repository: <https://github.com/thumbor/thumbor>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

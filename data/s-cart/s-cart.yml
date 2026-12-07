@@ -1,0 +1,10 @@
+name: "s-cart"
+description: "Online shop system for individuals and companies, developed with the Laravel framework."
+source_url: "https://gp247.net/en/s-cart.html"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gp247.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gp247.net/en/s-cart.html>\n- Repository: <https://github.com/gp247-official/s-cart>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

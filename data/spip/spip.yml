@@ -1,0 +1,10 @@
+name: "SPIP"
+description: "A publishing system for the web that supports collaborative work and multilingual sites, designed so web authors can use it without much technical knowledge."
+source_url: "https://www.spip.net/fr"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spip.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.spip.net/fr>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "MyBB"
+description: "A free and extensible forum software package that communities install on their own web server to host discussion boards."
+source_url: "https://mybb.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/mybb.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mybb.com/>\n- Repository: <https://github.com/mybb/mybb>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

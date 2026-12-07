@@ -1,0 +1,10 @@
+name: "Dotclear"
+description: "A blog publishing engine that gives individuals and small sites control over their own blog, written in PHP and run on a personal web host."
+source_url: "https://git.dotclear.org/dev/dotclear"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git.dotclear.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git.dotclear.org/dev/dotclear>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

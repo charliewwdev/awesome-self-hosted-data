@@ -1,0 +1,10 @@
+name: "RelayTV"
+description: "Software that turns a Linux machine attached to a television into a playback target, accepting links from a phone, Jellyfin or Emby libraries, IPTV channels and Home Assistant control."
+source_url: "https://relaytv.app"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/relaytv.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://relaytv.app>\n- Repository: <https://github.com/mcgeezy/relaytv>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

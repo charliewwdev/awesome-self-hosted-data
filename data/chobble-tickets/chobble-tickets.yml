@@ -1,0 +1,11 @@
+name: "Chobble Tickets"
+description: "An event ticketing system with QR code entry checks and encrypted attendee data, built to run as an edge function without a permanently running server. A paid hosted plan is also offered, with payments and refunds included."
+source_url: "https://tickets.chobble.com"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/tickets.chobble.com.ico"
+markdown: "## Details\n\n- Language: Deno\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tickets.chobble.com>\n- Repository: <https://github.com/chobbledotcom/tickets>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

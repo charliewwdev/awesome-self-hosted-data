@@ -1,0 +1,10 @@
+name: "Pingvin Share X"
+description: "File sharing platform with user accounts, reverse shares, expiring shares, S3 storage, stronger authentication options and ClamAV virus scanning, forked from Pingvin Share."
+source_url: "https://github.com/smp46/pingvin-share-x"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/smp46/pingvin-share-x>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 18:04"

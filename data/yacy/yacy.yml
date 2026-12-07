@@ -1,0 +1,11 @@
+name: "Yacy"
+description: "Decentralized search engine server in which participating peers crawl and index the web together, with no central operator."
+source_url: "https://yacy.net/en/index.html"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/yacy.net.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yacy.net/en/index.html>\n- Repository: <https://github.com/yacy/yacy_search_server>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

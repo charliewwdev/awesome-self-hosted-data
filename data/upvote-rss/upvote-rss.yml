@@ -1,0 +1,10 @@
+name: "Upvote RSS"
+description: "Turns popular posts on Hacker News, Reddit, Lemmy, Mbin and comparable sites into RSS feeds for any feed reader."
+source_url: "https://www.upvote-rss.com/"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.upvote-rss.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.upvote-rss.com/>\n- Repository: <https://github.com/johnwarne/upvote-rss>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

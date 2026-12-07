@@ -1,0 +1,11 @@
+name: "PiGallery 2"
+description: "A photo gallery website that works directly from a directory structure and is tuned to run on servers with limited resources."
+source_url: "https://bpatrik.github.io/pigallery2/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/bpatrik.github.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bpatrik.github.io/pigallery2/>\n- Repository: <https://github.com/bpatrik/pigallery2>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

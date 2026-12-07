@@ -1,0 +1,10 @@
+name: "AnyCable"
+description: "A real-time server for two-way communication over WebSockets and server-sent events, letting web applications push live updates to connected clients."
+source_url: "https://anycable.io/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/anycable.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://anycable.io/>\n- Repository: <https://github.com/anycable/anycable>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

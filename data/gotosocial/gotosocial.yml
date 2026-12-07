@@ -1,0 +1,11 @@
+name: "GoToSocial"
+description: "A federated social network server using ActivityPub that implements the Mastodon client API, so existing Mastodon apps can connect."
+source_url: "https://docs.gotosocial.org/en/latest/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.gotosocial.org.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.gotosocial.org/en/latest/>\n- Repository: <https://codeberg.org/superseriousbusiness/gotosocial>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

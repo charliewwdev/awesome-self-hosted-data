@@ -1,0 +1,10 @@
+name: "Shopware Community Edition"
+description: "Online store software offering a customer-facing shop, product catalog, checkout and admin area, which developers extend via APIs, themes, apps and plugins."
+source_url: "https://www.shopware.com/en/community/community-edition/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shopware.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.shopware.com/en/community/community-edition/>\n- Repository: <https://github.com/shopware/shopware>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

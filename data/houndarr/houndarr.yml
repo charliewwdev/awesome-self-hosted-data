@@ -1,0 +1,10 @@
+name: "Houndarr"
+description: "Scheduler that runs backlog searches for the Arr family of media managers (Radarr, Sonarr, Whisparr and others) in small batches, with cooldowns and hourly limits so indexers are not overloaded."
+source_url: "https://av1155.github.io/houndarr/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/av1155.github.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://av1155.github.io/houndarr/>\n- Repository: <https://github.com/av1155/houndarr>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

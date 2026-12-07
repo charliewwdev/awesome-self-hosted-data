@@ -1,0 +1,11 @@
+name: "Misskey"
+description: "A federated microblogging server that speaks ActivityPub, so its users can interact with people on other Fediverse servers such as Mastodon instances."
+source_url: "https://misskey.io/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/misskey.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://misskey.io/>\n- Repository: <https://github.com/misskey-dev/misskey>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

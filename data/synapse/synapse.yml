@@ -1,0 +1,10 @@
+name: "Synapse"
+description: "Server for the Matrix protocol, an open standard for decentralized chat. It lets people host their own homeserver and talk to others across the Matrix network."
+source_url: "https://element-hq.github.io/synapse/latest/index.html"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/element-hq.github.io.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://element-hq.github.io/synapse/latest/index.html>\n- Repository: <https://github.com/element-hq/synapse>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

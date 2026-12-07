@@ -1,0 +1,10 @@
+name: "wger"
+description: "Web-based tracker for workouts, fitness and body weight. It can also serve basic gym management needs and provides a full REST API."
+source_url: "https://wger.de/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/wger.de.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wger.de/>\n- Repository: <https://github.com/wger-project/wger>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

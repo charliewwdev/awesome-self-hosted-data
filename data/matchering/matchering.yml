@@ -1,0 +1,11 @@
+name: "Matchering"
+description: "Tool for automated music mastering that adjusts a track to match the sound of a reference song."
+source_url: "https://github.com/sergree/matchering"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/sergree/matchering>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

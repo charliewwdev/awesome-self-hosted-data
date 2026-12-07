@@ -1,0 +1,11 @@
+name: "solidtime"
+description: "Time tracker for freelancers and agencies to log hours against projects and clients."
+source_url: "https://www.solidtime.io"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "time-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.solidtime.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.solidtime.io>\n- Repository: <https://github.com/solidtime-io/solidtime>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

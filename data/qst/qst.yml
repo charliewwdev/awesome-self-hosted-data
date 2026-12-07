@@ -1,0 +1,10 @@
+name: "QST"
+description: "An online assessment system for running tests, from short quizzes on a phone to large proctored exams on desktop computers."
+source_url: "https://qstonline.org"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/qstonline.org.ico"
+markdown: "## Details\n\n- Language: Perl\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://qstonline.org>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

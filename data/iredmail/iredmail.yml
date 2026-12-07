@@ -1,0 +1,11 @@
+name: "iRedMail"
+description: "Script-driven mail server installer that sets up a complete mail system on Postfix and Dovecot, together with webmail and administration tools."
+source_url: "https://www.iredmail.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.iredmail.org.ico"
+markdown: "## Details\n\n- Language: Shell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.iredmail.org/>\n- Repository: <https://github.com/iredmail/iRedMail>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

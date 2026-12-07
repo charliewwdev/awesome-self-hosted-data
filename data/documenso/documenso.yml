@@ -1,0 +1,10 @@
+name: "Documenso"
+description: "A digital document signing platform where users send documents to be signed electronically, hosted on your own infrastructure."
+source_url: "https://documenso.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/documenso.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://documenso.com>\n- Repository: <https://github.com/documenso/documenso>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "multi-scrobbler"
+description: "A tool that collects listening history from several music sources and submits those plays to multiple scrobbling services, for listeners who use more than one player."
+source_url: "https://foxxmd.github.io/multi-scrobbler"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/foxxmd.github.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://foxxmd.github.io/multi-scrobbler>\n- Repository: <https://github.com/FoxxMD/multi-scrobbler>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

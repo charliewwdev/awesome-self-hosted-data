@@ -1,0 +1,11 @@
+name: "Peergos"
+description: "Private online storage to keep, share and view documents, music, videos and photos, with extras such as a calendar, news feed, to-do lists, messaging and a mail client."
+source_url: "https://peergos.org"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/peergos.org.ico"
+markdown: "## Details\n\n- Language: Java\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://peergos.org>\n- Repository: <https://github.com/Peergos/Peergos>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

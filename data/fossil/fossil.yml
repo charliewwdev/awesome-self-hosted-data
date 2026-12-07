@@ -1,0 +1,10 @@
+name: "Fossil"
+description: "A distributed version control system that also includes a built-in wiki and bug tracker, distributed as a single self-contained program."
+source_url: "https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fossil-scm.org.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki>\n\nLicense: BSD-2-Clause-FreeBSD.\n"
+updated_at: "2026-12-07 18:04"

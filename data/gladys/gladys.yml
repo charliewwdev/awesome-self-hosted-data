@@ -1,0 +1,10 @@
+name: "Gladys"
+description: "A home assistant that focuses on privacy, letting users control smart devices and automate their homes from their own server."
+source_url: "https://gladysassistant.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gladysassistant.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gladysassistant.com/>\n- Repository: <https://github.com/GladysAssistant/Gladys>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

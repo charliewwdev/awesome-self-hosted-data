@@ -1,0 +1,10 @@
+name: "Tuleap"
+description: "Open source suite for planning, tracking, coding and collaborating on software projects, covering agile planning, issues and repository hosting."
+source_url: "https://www.tuleap.com/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tuleap.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.tuleap.com/>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "FileGator"
+description: "File manager for multiple users with a single-page interface, where accounts can browse, upload and organize files on a server."
+source_url: "https://filegator.io/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/filegator.io.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://filegator.io/>\n- Repository: <https://github.com/filegator/filegator>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Canary Tokens"
+description: "Service that generates small tripwire files and links, known as canary tokens, that trigger an alert when someone touches them without permission."
+source_url: "https://canarytokens.org"
+category: "Security & Identity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/canarytokens.org.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://canarytokens.org>\n- Repository: <https://github.com/thinkst/opencanary>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Glowing Bear"
+description: "A web front end for the WeeChat IRC client, letting users reach their chat sessions from a browser."
+source_url: "https://github.com/glowing-bear/glowing-bear"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/glowing-bear/glowing-bear>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

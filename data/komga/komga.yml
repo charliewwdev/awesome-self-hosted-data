@@ -1,0 +1,12 @@
+name: "Komga"
+description: "Media server for comics, manga and bandes dessinees with a web reader and an interface for browsing libraries, also exposing an API and OPDS feeds."
+source_url: "https://komga.org"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+  - "media-server"
+icon_url: "https://icons.duckduckgo.com/ip3/komga.org.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://komga.org>\n- Repository: <https://github.com/gotson/komga>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

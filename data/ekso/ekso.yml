@@ -1,0 +1,10 @@
+name: "EKSO"
+description: "A proprietary work management system for planning programs, running service desks, tracking time and allocating resources, which customers operate themselves. The site targets defense, government and aerospace organizations."
+source_url: "https://ekso.app"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/ekso.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://ekso.app>\n"
+updated_at: "2026-12-07 18:04"

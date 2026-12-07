@@ -1,0 +1,11 @@
+name: "Piwigo"
+description: "Web photo gallery application developed collaboratively by its users and contributors."
+source_url: "https://piwigo.org/"
+category: "Photo & Video Galleries"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/piwigo.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://piwigo.org/>\n- Repository: <https://github.com/Piwigo/Piwigo>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

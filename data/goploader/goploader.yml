@@ -1,0 +1,11 @@
+name: "goploader"
+description: "A file sharing service with server-side encryption that works from the command line with curl, httpie and wget."
+source_url: "https://depado.github.io/goploader/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/depado.github.io.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://depado.github.io/goploader/>\n- Repository: <https://github.com/depado/goploader>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

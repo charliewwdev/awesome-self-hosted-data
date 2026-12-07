@@ -1,0 +1,10 @@
+name: "Sendy"
+description: "A newsletter application for sending bulk email through Amazon SES or other SMTP services."
+source_url: "https://sendy.co"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/sendy.co.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://sendy.co>\n"
+updated_at: "2026-12-07 18:04"

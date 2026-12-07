@@ -1,0 +1,11 @@
+name: "Tome"
+description: "Server for managing an ebook and manga collection, with a browser reader, OPDS feeds and metadata lookup. A KOReader plugin keeps reading progress in sync and feeds per-book statistics."
+source_url: "https://tome.bndct.sh"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/tome.bndct.sh.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tome.bndct.sh>\n- Repository: <https://github.com/bndct-devops/tome>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

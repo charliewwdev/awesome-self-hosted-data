@@ -1,0 +1,11 @@
+name: "Väinö"
+description: "Music server for the Raspberry Pi aimed at high-fidelity playback, with companion apps for iOS and Android."
+source_url: "https://supponexus.com/products/vaino"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "proprietary"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/supponexus.com.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Links\n\n- Website: <https://supponexus.com/products/vaino>\n"
+updated_at: "2026-12-07 18:04"

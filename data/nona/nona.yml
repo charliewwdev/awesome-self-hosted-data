@@ -1,0 +1,10 @@
+name: "Nona"
+description: "Service for feature flags and remotely managed app settings, exposing a REST API with support for multiple environments and JavaScript and .NET client libraries."
+source_url: "https://nonaconfig.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nonaconfig.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nonaconfig.com>\n- Repository: <https://github.com/Ryware/nona-config>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

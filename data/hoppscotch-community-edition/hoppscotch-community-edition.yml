@@ -1,0 +1,10 @@
+name: "Hoppscotch Community Edition"
+description: "Browser-based tool for building and sending API requests, used by developers to test and document REST, GraphQL and other endpoints."
+source_url: "https://hoppscotch.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/hoppscotch.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://hoppscotch.io>\n- Repository: <https://github.com/hoppscotch/hoppscotch>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

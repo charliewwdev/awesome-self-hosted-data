@@ -1,0 +1,11 @@
+name: "Stump"
+description: "Server for comics, manga and digital books, written for speed. It exposes an OPDS catalog so reader apps can browse and download from the library."
+source_url: "https://www.stumpapp.dev"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/www.stumpapp.dev.ico"
+markdown: "## Details\n\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.stumpapp.dev>\n- Repository: <https://github.com/stumpapp/stump>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

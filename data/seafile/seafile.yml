@@ -1,0 +1,10 @@
+name: "Seafile"
+description: "A file hosting and sharing system aimed at teams and organizations, with sync clients and a web interface."
+source_url: "https://www.seafile.com/en/home/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seafile.com.ico"
+markdown: "## Details\n\n- Language: C\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.seafile.com/en/home/>\n- Repository: <https://github.com/haiwen/seafile>\n\nLicense: GPL-2.0, GPL-3.0, AGPL-3.0, Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

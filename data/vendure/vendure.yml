@@ -1,0 +1,10 @@
+name: "Vendure"
+description: "Headless commerce framework. Developers use it to build online stores with a customizable backend and their own storefront."
+source_url: "https://www.vendure.io"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vendure.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.vendure.io>\n- Repository: <https://github.com/vendurehq/vendure>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

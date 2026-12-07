@@ -1,0 +1,10 @@
+name: "Telebugs"
+description: "Commercial error tracker that you host yourself and pay for once instead of by subscription. Developers use it to collect and review application errors."
+source_url: "https://telebugs.com/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/telebugs.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://telebugs.com/>\n"
+updated_at: "2026-12-07 18:04"

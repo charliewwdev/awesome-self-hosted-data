@@ -1,0 +1,11 @@
+name: "Sendmail"
+description: "A long-established mail transfer agent that moves email between servers. The vendor's page now promotes a commercial platform built on it for large environments that run open source."
+source_url: "https://www.proofpoint.com/us/products/email-protection/open-source-email-solution"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.proofpoint.com.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.proofpoint.com/us/products/email-protection/open-source-email-solution>\n\nLicense: Sendmail.\n"
+updated_at: "2026-12-07 18:04"

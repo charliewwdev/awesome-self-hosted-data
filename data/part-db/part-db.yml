@@ -1,0 +1,10 @@
+name: "Part-DB"
+description: "An inventory management system for electronic components, helping hobbyists and engineers track parts, storage locations and stock."
+source_url: "https://docs.part-db.de/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.part-db.de.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.part-db.de/>\n- Repository: <https://github.com/Part-DB/Part-DB-server>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

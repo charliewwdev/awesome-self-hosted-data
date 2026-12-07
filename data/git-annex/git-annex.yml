@@ -1,0 +1,10 @@
+name: "Git Annex"
+description: "A tool that synchronizes files between computers, servers and external drives, handling large files alongside Git repositories."
+source_url: "https://git-annex.branchable.com/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git-annex.branchable.com.ico"
+markdown: "## Details\n\n- Language: Haskell\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git-annex.branchable.com/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

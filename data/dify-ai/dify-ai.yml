@@ -1,0 +1,10 @@
+name: "Dify.ai"
+description: "A platform for building and running applications and agents based on large language models. Its site now frames it as an agent management product with model choice, access control and live activity monitoring."
+source_url: "https://dify.ai"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/dify.ai.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Links\n\n- Website: <https://dify.ai>\n- Repository: <https://github.com/langgenius/dify>\n\nLicense: Apache-2.0, Commons-Clause.\n"
+updated_at: "2026-12-07 18:04"

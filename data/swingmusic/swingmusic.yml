@@ -1,0 +1,11 @@
+name: "SwingMusic"
+description: "Self-hosted player that streams a music collection kept on your own storage through a web interface; you provide the library."
+source_url: "https://swingmx.com/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/swingmx.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://swingmx.com/>\n- Repository: <https://github.com/swingmx/swingmusic>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

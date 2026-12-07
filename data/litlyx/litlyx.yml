@@ -1,0 +1,10 @@
+name: "Litlyx"
+description: "Analytics service for websites with an AI-assisted dashboard that can be self-hosted and is designed to comply with GDPR."
+source_url: "https://litlyx.com"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/litlyx.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://litlyx.com>\n- Repository: <https://github.com/Litlyx/litlyx>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

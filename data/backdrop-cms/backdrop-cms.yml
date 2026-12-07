@@ -1,0 +1,10 @@
+name: "Backdrop CMS"
+description: "A content management system for small and medium-sized businesses and non-profit organizations, offering a broad set of site-building features."
+source_url: "https://backdropcms.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/backdropcms.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://backdropcms.org/>\n- Repository: <https://github.com/backdrop/backdrop>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

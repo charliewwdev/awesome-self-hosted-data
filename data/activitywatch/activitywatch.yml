@@ -1,0 +1,10 @@
+name: "ActivityWatch"
+description: "An application that records which programs and websites you use on your devices and stores the data locally, so you can review how your time is spent."
+source_url: "https://activitywatch.net"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/activitywatch.net.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://activitywatch.net>\n- Repository: <https://github.com/ActivityWatch/activitywatch>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

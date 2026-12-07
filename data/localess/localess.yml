@@ -1,0 +1,10 @@
+name: "Localess"
+description: "Content and translation management system for websites and apps, with AI assistance for translating content into several languages."
+source_url: "https://localess.org/home"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/localess.org.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://localess.org/home>\n- Repository: <https://github.com/Lessify/localess>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "tududi"
+description: "Task management tool with a hierarchical structure, recurring tasks and Telegram integration for adding and checking tasks from chat."
+source_url: "https://tududi.com/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tududi.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tududi.com/>\n- Repository: <https://github.com/chrisvel/tududi>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

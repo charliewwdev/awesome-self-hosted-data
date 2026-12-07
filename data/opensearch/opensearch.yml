@@ -1,0 +1,11 @@
+name: "OpenSearch"
+description: "A distributed search engine with a REST API, used by developers and operators to index and query large amounts of text and log data."
+source_url: "https://opensearch.org"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "search"
+icon_url: "https://icons.duckduckgo.com/ip3/opensearch.org.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker, Kubernetes, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opensearch.org>\n- Repository: <https://github.com/opensearch-project/OpenSearch>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

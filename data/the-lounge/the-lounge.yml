@@ -1,0 +1,10 @@
+name: "The Lounge"
+description: "Web-based IRC client that stays connected to your chat networks on a server, so you can pick up conversations from any browser or device."
+source_url: "https://thelounge.chat/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/thelounge.chat.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://thelounge.chat/>\n- Repository: <https://github.com/thelounge/thelounge>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

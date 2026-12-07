@@ -1,0 +1,10 @@
+name: "Hook0"
+description: "Webhook delivery service that lets online products offer webhooks to their own customers, handling event dispatch and keeping a history of what was sent."
+source_url: "https://www.hook0.com"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hook0.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Links\n\n- Website: <https://www.hook0.com>\n- Repository: <https://gitlab.com/hook0/hook0>\n\nLicense: SSPL-1.0.\n"
+updated_at: "2026-12-07 18:04"

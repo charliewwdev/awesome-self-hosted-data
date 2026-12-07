@@ -1,0 +1,11 @@
+name: "Kimai"
+description: "Time tracking application where people log hours worked and generate summaries of their activities for clients or internal reports."
+source_url: "https://www.kimai.org/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "time-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kimai.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kimai.org/>\n- Repository: <https://github.com/kimai/kimai>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

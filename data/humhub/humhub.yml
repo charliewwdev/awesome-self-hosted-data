@@ -1,0 +1,10 @@
+name: "HumHub"
+description: "Extensible framework for running a private social network, used by companies, clubs and communities that want members to share content in a controlled space."
+source_url: "https://www.humhub.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.humhub.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.humhub.com/>\n- Repository: <https://github.com/humhub/humhub>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "wildduck"
+description: "Mail server speaking IMAP and POP3, designed to scale across machines with no single point of failure."
+source_url: "https://wildduck.email/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/wildduck.email.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wildduck.email/>\n- Repository: <https://github.com/zone-eu/wildduck>\n\nLicense: EUPL-1.2.\n"
+updated_at: "2026-12-07 18:04"

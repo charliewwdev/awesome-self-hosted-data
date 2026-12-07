@@ -1,0 +1,11 @@
+name: "Surmai"
+description: "Travel organizer for individuals and families, where several people can plan trips together and keep itineraries and related details in one shared place."
+source_url: "https://surmai.app/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "travel"
+icon_url: "https://icons.duckduckgo.com/ip3/surmai.app.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://surmai.app/>\n- Repository: <https://github.com/rohitkumbhar/surmai>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

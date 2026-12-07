@@ -1,0 +1,11 @@
+name: "Courier MTA"
+description: "Mail server and groupware suite for organizations, with SMTP, IMAP and POP3 services, webmail, mailing lists and a basic web calendar with scheduling."
+source_url: "https://www.courier-mta.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/www.courier-mta.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.courier-mta.org/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Forward Email"
+description: "An encrypted, privacy-focused email service that handles hosting, forwarding and sending for individuals and domains in one package."
+source_url: "https://forwardemail.net"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "source-available"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/forwardemail.net.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Links\n\n- Website: <https://forwardemail.net>\n- Repository: <https://github.com/forwardemail/forwardemail.net>\n\nLicense: BUSL-1.1, MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

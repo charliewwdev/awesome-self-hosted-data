@@ -1,0 +1,11 @@
+name: "Fork Recipes"
+description: "A recipe manager for collecting and organizing your own cooking recipes in a self-hosted app."
+source_url: "https://mikebgrep.github.io/forkapi/latest/clients/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "recipes"
+icon_url: "https://icons.duckduckgo.com/ip3/mikebgrep.github.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mikebgrep.github.io/forkapi/latest/clients/>\n- Repository: <https://github.com/mikebgrep/fork.recipes>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

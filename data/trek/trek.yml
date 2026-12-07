@@ -1,0 +1,12 @@
+name: "TREK"
+description: "Shared travel planning app with maps, daily itineraries, budgets, packing lists, bookings and a trip journal. Installable as a progressive web app."
+source_url: "https://github.com/liketrek/TREK"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "travel"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/liketrek/TREK>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

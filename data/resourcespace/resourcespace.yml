@@ -1,0 +1,10 @@
+name: "ResourceSpace"
+description: "A digital asset management system for organizing, storing and finding files such as images and documents."
+source_url: "https://www.resourcespace.com"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.resourcespace.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.resourcespace.com>\n\nLicense: BSD-4-Clause.\n"
+updated_at: "2026-12-07 18:04"

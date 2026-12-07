@@ -1,0 +1,11 @@
+name: "MyMangaDB"
+description: "A manager for manga collections that fetches metadata automatically, imports lists from MyAnimeList and shows detailed statistics about what a collector owns."
+source_url: "https://github.com/FabianRolfMatthiasNoll/MyMangaDB"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "e-books"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/FabianRolfMatthiasNoll/MyMangaDB>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

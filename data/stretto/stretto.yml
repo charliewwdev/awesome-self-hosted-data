@@ -1,0 +1,11 @@
+name: "Stretto"
+description: "Music player that imports tracks from YouTube and SoundCloud and suggests new music through iTunes and Spotify data. It runs as a web app on your own server."
+source_url: "https://github.com/benkaiser/stretto"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/benkaiser/stretto>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,68 @@
+- id: archiving
+  name: "Archiving"
+- id: crm
+  name: "CRM"
+- id: databases
+  name: "Databases"
+- id: dns
+  name: "DNS"
+- id: e-books
+  name: "E-books"
+- id: education
+  name: "Education"
+- id: encryption
+  name: "Encryption"
+- id: fediverse
+  name: "Fediverse"
+- id: finance
+  name: "Finance"
+- id: forum
+  name: "Forum"
+- id: help-desk
+  name: "Help Desk"
+- id: kanban
+  name: "Kanban"
+- id: low-code
+  name: "Low-Code"
+- id: mail-server
+  name: "Mail Server"
+- id: media-server
+  name: "Media Server"
+- id: music
+  name: "Music"
+- id: notifications
+  name: "Notifications"
+- id: open-source
+  name: "Open Source"
+- id: pastebin
+  name: "Pastebin"
+- id: payments
+  name: "Payments"
+- id: photos
+  name: "Photos"
+- id: podcasts
+  name: "Podcasts"
+- id: proprietary
+  name: "Proprietary"
+- id: recipes
+  name: "Recipes"
+- id: search
+  name: "Search"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: smart-home
+  name: "Smart Home"
+- id: source-available
+  name: "Source Available"
+- id: surveillance
+  name: "Surveillance"
+- id: time-tracking
+  name: "Time Tracking"
+- id: travel
+  name: "Travel"
+- id: url-shortener
+  name: "URL Shortener"
+- id: voip
+  name: "VoIP"
+- id: wiki
+  name: "Wiki"

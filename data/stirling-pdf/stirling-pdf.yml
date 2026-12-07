@@ -1,0 +1,10 @@
+name: "Stirling-PDF"
+description: "Locally hosted web application for working with PDF files. It handles tasks such as merging, splitting, format conversion and OCR without sending documents to a third party."
+source_url: "https://github.com/Stirling-Tools/Stirling-PDF"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Stirling-Tools/Stirling-PDF>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

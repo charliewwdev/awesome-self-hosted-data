@@ -1,0 +1,11 @@
+name: "OpenSMTPD"
+description: "An SMTP server from the OpenBSD project, written with a focus on security, for administrators who run their own mail transfer."
+source_url: "https://opensmtpd.org/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/opensmtpd.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opensmtpd.org/>\n- Repository: <https://github.com/OpenSMTPD/OpenSMTPD>\n\nLicense: ISC.\n"
+updated_at: "2026-12-07 18:04"

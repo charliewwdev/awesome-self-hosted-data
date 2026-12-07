@@ -1,0 +1,11 @@
+name: "ioBroker"
+description: "Internet of Things integration platform used for home automation, smart metering, assisted living, process automation, data visualization and logging."
+source_url: "https://www.iobroker.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/www.iobroker.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.iobroker.com/>\n- Repository: <https://github.com/ioBroker/ioBroker>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Receipt Wrangler"
+description: "A receipt manager that uses AI to help users create, categorize and organize receipts quickly."
+source_url: "https://receiptwrangler.io"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/receiptwrangler.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://receiptwrangler.io>\n- Repository: <https://github.com/Receipt-Wrangler/receipt-wrangler>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

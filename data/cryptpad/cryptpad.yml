@@ -1,0 +1,11 @@
+name: "CryptPad"
+description: "A collaboration suite for editing documents together, with changes synchronized in real time and content encrypted so the server cannot read it."
+source_url: "https://cryptpad.org"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/cryptpad.org.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cryptpad.org>\n- Repository: <https://github.com/cryptpad/cryptpad>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

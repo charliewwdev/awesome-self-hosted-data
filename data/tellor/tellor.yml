@@ -1,0 +1,11 @@
+name: "Tellor"
+description: "Single-user kanban to-do app with a compact interface. It can import boards from Trello, which makes moving existing work over straightforward."
+source_url: "https://tellor.cc/"
+category: "Project Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "kanban"
+icon_url: "https://icons.duckduckgo.com/ip3/tellor.cc.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tellor.cc/>\n- Repository: <https://github.com/Voldrix/Tellor>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

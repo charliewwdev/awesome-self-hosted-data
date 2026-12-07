@@ -1,0 +1,10 @@
+name: "Heimdall"
+description: "Start page that gathers links to the web applications you run into one organized dashboard, so a home server's services are reachable from a single screen."
+source_url: "https://heimdall.site/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/heimdall.site.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://heimdall.site/>\n- Repository: <https://github.com/linuxserver/Heimdall>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

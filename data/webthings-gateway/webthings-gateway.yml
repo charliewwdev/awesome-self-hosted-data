@@ -1,0 +1,11 @@
+name: "WebThings Gateway"
+description: "Software for the Web of Things consisting of a gateway that connects smart home devices and a framework used to build such devices."
+source_url: "https://webthings.io/gateway/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/webthings.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://webthings.io/gateway/>\n- Repository: <https://github.com/WebThingsIO/gateway>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "I, Librarian"
+description: "Library manager for scientific papers in PDF and office documents, with additional tools suited to students, labs and other research teams, in universities and companies."
+source_url: "https://i-librarian.net"
+category: "Document Management"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "education"
+icon_url: "https://icons.duckduckgo.com/ip3/i-librarian.net.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://i-librarian.net>\n- Repository: <https://github.com/mkucej/i-librarian-free>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

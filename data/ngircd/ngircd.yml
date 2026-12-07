@@ -1,0 +1,10 @@
+name: "ngircd"
+description: "A portable Internet Relay Chat server that is small in size, suited to private networks or small groups running their own chat."
+source_url: "https://ngircd.barton.de/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ngircd.barton.de.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ngircd.barton.de/>\n- Repository: <https://github.com/ngircd/ngircd>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

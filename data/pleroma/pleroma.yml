@@ -1,0 +1,11 @@
+name: "Pleroma"
+description: "A federated microblogging server compatible with Mastodon, GNU social and ActivityPub, so its users can follow accounts across the Fediverse."
+source_url: "https://pleroma.social"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "fediverse"
+icon_url: "https://icons.duckduckgo.com/ip3/pleroma.social.ico"
+markdown: "## Details\n\n- Language: Elixir\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pleroma.social>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

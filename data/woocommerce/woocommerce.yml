@@ -1,0 +1,10 @@
+name: "WooCommerce"
+description: "E-commerce plugin for WordPress that turns a WordPress site into an online store."
+source_url: "https://woocommerce.com/"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/woocommerce.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://woocommerce.com/>\n- Repository: <https://github.com/woocommerce/woocommerce>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

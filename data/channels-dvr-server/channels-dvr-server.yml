@@ -1,0 +1,10 @@
+name: "Channels DVR Server"
+description: "A server that gives a household DVR functionality for recording and watching live television through the Channels apps."
+source_url: "https://getchannels.com/dvr-server/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/getchannels.com.ico"
+markdown: "## Links\n\n- Website: <https://getchannels.com/dvr-server/>\n"
+updated_at: "2026-12-07 18:04"

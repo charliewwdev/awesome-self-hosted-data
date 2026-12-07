@@ -1,0 +1,11 @@
+name: "Chibisafe"
+description: "A file uploader that accepts photos, documents and other files and returns a link to share, designed to be quick to set up."
+source_url: "https://chibisafe.app"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "photos"
+icon_url: "https://icons.duckduckgo.com/ip3/chibisafe.app.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chibisafe.app>\n- Repository: <https://github.com/chibisafe/chibisafe>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

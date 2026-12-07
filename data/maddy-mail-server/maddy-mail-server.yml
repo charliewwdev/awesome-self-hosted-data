@@ -1,0 +1,11 @@
+name: "Maddy Mail Server"
+description: "Mail server in a single program that implements SMTP and IMAP, taking over the jobs of Postfix, Dovecot, OpenDKIM, OpenSPF and OpenDMARC."
+source_url: "https://maddy.email/"
+category: "Email"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "mail-server"
+icon_url: "https://icons.duckduckgo.com/ip3/maddy.email.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://maddy.email/>\n- Repository: <https://github.com/foxcpp/maddy>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Opengist"
+description: "A paste and snippet sharing service where each paste is stored as a Git repository, so it can be cloned and versioned."
+source_url: "https://opengist.io"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "pastebin"
+icon_url: "https://icons.duckduckgo.com/ip3/opengist.io.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://opengist.io>\n- Repository: <https://github.com/thomiceli/opengist>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

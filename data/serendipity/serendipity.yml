@@ -1,0 +1,10 @@
+name: "Serendipity"
+description: "A PHP blog engine that uses Smarty templates and can be extended and customized, also known as s9y."
+source_url: "https://docs.s9y.org/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.s9y.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.s9y.org/>\n- Repository: <https://github.com/s9y/Serendipity>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

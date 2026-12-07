@@ -1,0 +1,11 @@
+name: "NocoDB"
+description: "A no-code platform that puts a spreadsheet-style interface on top of an existing database, so teams can browse, edit and share data without writing queries."
+source_url: "https://www.nocodb.com/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nocodb.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.nocodb.com/>\n- Repository: <https://github.com/nocodb/nocodb>\n\nLicense: SUL-1.0.\n"
+updated_at: "2026-12-07 18:04"

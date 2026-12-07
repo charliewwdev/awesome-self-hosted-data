@@ -1,0 +1,10 @@
+name: "Faved"
+description: "A knowledge database where notes, tasks, contacts and saved web pages live together as linked records with their own fields. The vendor offers a hosted trial with AI that fills in saved pages, and the open-source classic bookmark manager can still be self-hosted."
+source_url: "https://faved.to/"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/faved.to.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://faved.to/>\n- Repository: <https://github.com/denho/faved>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

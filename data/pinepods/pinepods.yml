@@ -1,0 +1,11 @@
+name: "Pinepods"
+description: "A podcast manager for several users that keeps data such as listening progress and themes in a central database, so they follow a user between devices."
+source_url: "https://www.pinepods.online/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "podcasts"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pinepods.online.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.pinepods.online/>\n- Repository: <https://github.com/madeofpendletonwool/PinePods>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

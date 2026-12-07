@@ -1,0 +1,10 @@
+name: "Slink"
+description: "An image sharing platform that gives users control over how their images are shared."
+source_url: "https://docs.slinkapp.io/"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.slinkapp.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.slinkapp.io/>\n- Repository: <https://github.com/andrii-kryvoviaz/slink>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

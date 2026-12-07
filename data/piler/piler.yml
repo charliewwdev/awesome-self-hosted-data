@@ -1,0 +1,11 @@
+name: "Piler"
+description: "An email archiving solution with many features for storing, searching and retaining company mail."
+source_url: "https://www.mailpiler.org/"
+category: "Backup"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "archiving"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mailpiler.org.ico"
+markdown: "## Details\n\n- Language: C\n- Deployment: Docker, Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mailpiler.org/>\n- Repository: <https://github.com/jsuto/piler>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

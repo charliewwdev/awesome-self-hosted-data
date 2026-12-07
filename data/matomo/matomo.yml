@@ -1,0 +1,10 @@
+name: "Matomo"
+description: "Web analytics platform that tracks website visitors while keeping data under the owner's control and respecting visitor privacy."
+source_url: "https://matomo.org/"
+category: "Analytics"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/matomo.org.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://matomo.org/>\n- Repository: <https://github.com/matomo-org/matomo>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

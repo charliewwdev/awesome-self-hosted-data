@@ -1,0 +1,11 @@
+name: "Django-CRM"
+description: "A customer relationship manager with task tracking, email marketing and analytics, built on Django for freelancers and businesses that want to customize it."
+source_url: "https://DjangoCRM.github.io/info/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "crm"
+icon_url: "https://icons.duckduckgo.com/ip3/djangocrm.github.io.ico"
+markdown: "## Details\n\n- Language: Python\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://DjangoCRM.github.io/info/>\n- Repository: <https://github.com/DjangoCRM/django-crm>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

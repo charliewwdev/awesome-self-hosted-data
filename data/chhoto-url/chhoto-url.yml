@@ -1,0 +1,11 @@
+name: "Chhoto URL"
+description: "A small URL shortener written in Rust and forked from simply-shorten, for hosting your own short links with no extra features."
+source_url: "https://chhoto.link"
+category: "Bookmarks & Read Later"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "url-shortener"
+icon_url: "https://icons.duckduckgo.com/ip3/chhoto.link.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chhoto.link>\n- Repository: <https://github.com/SinTan1729/chhoto-url>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

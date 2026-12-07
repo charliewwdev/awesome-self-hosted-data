@@ -1,0 +1,11 @@
+name: "Thingsboard"
+description: "IoT platform for managing devices, collecting their data, processing it and displaying it in dashboards. Used in connected-device and sensor projects."
+source_url: "https://thingsboard.io/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "smart-home"
+icon_url: "https://icons.duckduckgo.com/ip3/thingsboard.io.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://thingsboard.io/>\n- Repository: <https://github.com/thingsboard/thingsboard>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

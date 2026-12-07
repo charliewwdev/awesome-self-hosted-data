@@ -1,0 +1,10 @@
+name: "MeshCentral"
+description: "Self-hosted web server for remote administration of computers, whether they sit on your LAN or elsewhere online. IT staff and home users use it for remote desktop, terminal access and device management."
+source_url: "https://meshcentral.com/"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/meshcentral.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://meshcentral.com/>\n- Repository: <https://github.com/Ylianst/MeshCentral>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

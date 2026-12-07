@@ -1,0 +1,10 @@
+name: "SeaweedFS"
+description: "A distributed file system with WebDAV, S3 API, FUSE and HDFS access, tuned for storing many small files and for adding capacity as needed."
+source_url: "https://github.com/seaweedfs/seaweedfs"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/seaweedfs/seaweedfs>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

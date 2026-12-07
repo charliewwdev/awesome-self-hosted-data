@@ -1,0 +1,11 @@
+name: "Misago"
+description: "A forum application written in Python on Django, built for communities that want a threaded discussion board that adapts to different screen sizes."
+source_url: "https://misago-project.org/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "forum"
+icon_url: "https://icons.duckduckgo.com/ip3/misago-project.org.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://misago-project.org/>\n- Repository: <https://github.com/rafalp/Misago>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

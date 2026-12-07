@@ -1,0 +1,10 @@
+name: "Yetishare"
+description: "File hosting script that stores uploads on Amazon S3, Wasabi, Backblaze, SFTP or local disk, for running your own file sharing site."
+source_url: "https://yetishare.com"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/yetishare.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Links\n\n- Website: <https://yetishare.com>\n"
+updated_at: "2026-12-07 18:04"

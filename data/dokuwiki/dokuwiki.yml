@@ -1,0 +1,11 @@
+name: "Dokuwiki"
+description: "A standards-compliant wiki engine that stores all pages as plain text files, so no database is needed and the content can be read outside the wiki."
+source_url: "https://github.com/dokuwiki/dokuwiki"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/dokuwiki/dokuwiki>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Enigma 1/2 BBS"
+description: "A multi-platform bulletin board system engine that allows unlimited callers and can run legacy DOS door games, for people reviving the BBS scene."
+source_url: "https://nuskooler.github.io/enigma-bbs/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nuskooler.github.io.ico"
+markdown: "## Details\n\n- Language: Shell\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuskooler.github.io/enigma-bbs/>\n- Repository: <https://github.com/NuSkooler/enigma-bbs>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 18:04"

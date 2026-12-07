@@ -1,0 +1,10 @@
+name: "YoutubeDL-Server"
+description: "Front end to Youtube-DL offering a browser page and a REST API, for saving videos on a server to watch later."
+source_url: "https://github.com/nbr23/youtube-dl-server"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Python\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/nbr23/youtube-dl-server>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

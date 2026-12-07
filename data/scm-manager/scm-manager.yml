@@ -1,0 +1,10 @@
+name: "SCM Manager"
+description: "Web application for hosting and administering Subversion, Git and Mercurial repositories and sharing them over HTTP."
+source_url: "https://www.scm-manager.org/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scm-manager.org.ico"
+markdown: "## Details\n\n- Language: Java\n- Deployment: Debian package, Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.scm-manager.org/>\n- Repository: <https://github.com/scm-manager/scm-manager>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 18:04"

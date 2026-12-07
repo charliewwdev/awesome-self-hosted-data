@@ -1,0 +1,10 @@
+name: "EventSchedule"
+description: "A tool for publishing event listings, selling tickets and bringing local communities together around shared calendars."
+source_url: "https://eventschedule.com/"
+category: "Calendar & Contacts"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/eventschedule.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://eventschedule.com/>\n- Repository: <https://github.com/eventschedule/eventschedule>\n\nLicense: AAL.\n"
+updated_at: "2026-12-07 18:04"

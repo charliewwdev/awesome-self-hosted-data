@@ -1,0 +1,10 @@
+name: "Bencher"
+description: "A set of continuous benchmarking tools that track performance results over time and flag regressions inside CI pipelines."
+source_url: "https://bencher.dev/"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bencher.dev.ico"
+markdown: "## Details\n\n- Language: Rust\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bencher.dev/>\n- Repository: <https://github.com/bencherdev/bencher>\n\nLicense: MIT, Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

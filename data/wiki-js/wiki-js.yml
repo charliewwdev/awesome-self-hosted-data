@@ -1,0 +1,11 @@
+name: "Wiki.js"
+description: "Wiki application that stores content in Git and writes pages in Markdown, with a web editor for teams documenting their work."
+source_url: "https://js.wiki/"
+category: "Notes & Wikis"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "wiki"
+icon_url: "https://icons.duckduckgo.com/ip3/js.wiki.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker, Kubernetes\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://js.wiki/>\n- Repository: <https://github.com/requarks/wiki>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

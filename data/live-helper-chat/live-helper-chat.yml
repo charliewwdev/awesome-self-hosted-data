@@ -1,0 +1,10 @@
+name: "Live Helper Chat"
+description: "Live support chat system that website owners add to their site to talk with visitors in real time."
+source_url: "https://livehelperchat.com/"
+category: "Communication & Chat"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/livehelperchat.com.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://livehelperchat.com/>\n- Repository: <https://github.com/LiveHelperChat/livehelperchat>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

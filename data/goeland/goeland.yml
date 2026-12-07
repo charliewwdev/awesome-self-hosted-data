@@ -1,0 +1,10 @@
+name: "Goeland"
+description: "A tool that converts RSS and Atom feeds into email digests delivered to your inbox."
+source_url: "https://github.com/slurdge/goeland"
+category: "Feed Readers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/slurdge/goeland>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

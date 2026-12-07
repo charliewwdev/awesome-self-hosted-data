@@ -1,0 +1,10 @@
+name: "Grist"
+description: "Spreadsheet with relational data structure, access rules defined by formulas and a self-contained portable file format."
+source_url: "https://getgrist.com/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/getgrist.com.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getgrist.com/>\n- Repository: <https://github.com/gristlabs/grist-core>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

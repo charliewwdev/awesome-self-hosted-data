@@ -1,0 +1,10 @@
+name: "Automatisch"
+description: "A workflow automation tool that links services like Twitter and Slack so routine business processes run without manual steps."
+source_url: "https://automatisch.io"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/automatisch.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://automatisch.io>\n- Repository: <https://github.com/automatisch/automatisch>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

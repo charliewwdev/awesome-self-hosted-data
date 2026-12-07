@@ -1,0 +1,11 @@
+name: "mStream"
+description: "Server for streaming your own music collection, with graphical tools for administration, available for Linux, Windows and Mac."
+source_url: "https://mstream.io/"
+category: "Media Streaming"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "music"
+icon_url: "https://icons.duckduckgo.com/ip3/mstream.io.ico"
+markdown: "## Details\n\n- Language: Node.js\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mstream.io/>\n- Repository: <https://github.com/IrosTheBeggar/mStream>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

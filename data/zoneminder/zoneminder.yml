@@ -1,0 +1,11 @@
+name: "Zoneminder"
+description: "Closed-circuit television software that records and monitors video from IP, USB and analog cameras."
+source_url: "https://www.zoneminder.com/"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "surveillance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoneminder.com.ico"
+markdown: "## Details\n\n- Language: PHP\n- Deployment: Debian package\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.zoneminder.com/>\n- Repository: <https://github.com/ZoneMinder/zoneminder>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

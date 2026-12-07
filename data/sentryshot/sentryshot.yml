@@ -1,0 +1,11 @@
+name: "SentryShot"
+description: "A video surveillance management system for recording and viewing camera feeds, run on the user's own hardware."
+source_url: "https://codeberg.org/SentryShot/sentryshot"
+category: "Monitoring & Status Pages"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "surveillance"
+icon_url: "https://icons.duckduckgo.com/ip3/codeberg.org.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://codeberg.org/SentryShot/sentryshot>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 18:04"

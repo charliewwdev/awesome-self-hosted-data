@@ -1,0 +1,12 @@
+name: "not-th.re"
+description: "A paste sharing service that encrypts content in the browser and offers the Monaco code editor for writing snippets."
+source_url: "https://not-th.re"
+category: "File Sync & Sharing"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "pastebin"
+  - "encryption"
+icon_url: "https://icons.duckduckgo.com/ip3/not-th.re.ico"
+markdown: "## Details\n\n- Language: Node.js\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://not-th.re>\n- Repository: <https://github.com/not-three/main>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

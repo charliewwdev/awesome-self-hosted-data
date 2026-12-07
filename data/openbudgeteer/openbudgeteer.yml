@@ -1,0 +1,11 @@
+name: "OpenBudgeteer"
+description: "Budget tracker that follows the bucket method: income is split into buckets, each one reserved for a spending purpose."
+source_url: "https://github.com/TheAxelander/OpenBudgeteer"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: C#\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/TheAxelander/OpenBudgeteer>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

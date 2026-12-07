@@ -1,0 +1,10 @@
+name: "Dittofeed"
+description: "A customer messaging platform for campaigns and event-triggered email and SMS. The vendor's hosted cloud service closed on October 31, 2026, so the project is now used by self-hosting it."
+source_url: "https://www.dittofeed.com"
+category: "Automation & Workflows"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dittofeed.com.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.dittofeed.com>\n- Repository: <https://github.com/dittofeed/dittofeed>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

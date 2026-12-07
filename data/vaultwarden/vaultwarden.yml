@@ -1,0 +1,10 @@
+name: "Vaultwarden"
+description: "Server written in Rust that implements the Bitwarden API in a small package, so Bitwarden clients can use a self-hosted password vault."
+source_url: "https://github.com/dani-garcia/vaultwarden"
+category: "Password Managers"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Rust\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/dani-garcia/vaultwarden>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

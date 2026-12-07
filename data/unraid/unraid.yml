@@ -1,0 +1,10 @@
+name: "Unraid"
+description: "Linux-based operating system for home media servers and NAS setups, where users run storage arrays, containers and virtual machines."
+source_url: "https://www.unraid.net"
+category: "Dashboards & Home Automation"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.unraid.net.ico"
+markdown: "## Links\n\n- Website: <https://www.unraid.net>\n"
+updated_at: "2026-12-07 18:04"

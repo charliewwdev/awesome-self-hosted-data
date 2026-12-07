@@ -1,0 +1,10 @@
+name: "NutriTrace"
+description: "Tracks food intake and diet using barcode scans, data from fitness trackers such as Fitbit and Garmin, calorie targets that adjust over time, accounts shared between users, and an AI helper."
+source_url: "https://traceapps.github.io/docs/"
+category: "Office & Productivity"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/traceapps.github.io.ico"
+markdown: "## Details\n\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://traceapps.github.io/docs/>\n- Repository: <https://github.com/TraceApps/nutritrace>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Sharetribe"
+description: "A platform for creating a peer-to-peer marketplace, available both self-hosted and as a hosted service."
+source_url: "https://www.sharetribe.com"
+category: "E-commerce"
+tags:
+  - "self-hosted"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sharetribe.com.ico"
+markdown: "## Details\n\n- Language: Ruby\n\n## Links\n\n- Website: <https://www.sharetribe.com>\n"
+updated_at: "2026-12-07 18:04"

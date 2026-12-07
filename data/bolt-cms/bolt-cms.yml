@@ -1,0 +1,10 @@
+name: "Bolt CMS"
+description: "A content management tool designed to stay straightforward for editors and developers when building and maintaining websites."
+source_url: "https://boltcms.io/"
+category: "Blogging & CMS"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/boltcms.io.ico"
+markdown: "## Details\n\n- Language: PHP\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://boltcms.io/>\n- Repository: <https://github.com/bolt/core>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"
